@@ -1,0 +1,11 @@
+name: air-meteo-dbt
+version: '1.0'
+config-version: 2
+
+profile: air-meteo-dbt
+
+model-paths: ["models"]
+target-path: "target"
+clean-targets:
+  - "target"
+  - "dbt_modules"

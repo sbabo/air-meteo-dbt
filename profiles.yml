@@ -1,0 +1,11 @@
+air-meteo-profile:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: postgres
+      user: postgres
+      password: airmeteo
+      port: 5432
+      dbname: air_meteo_db
+      schema: public
