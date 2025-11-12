@@ -1,4 +1,4 @@
--- Modèle staging pour les données de pollution de l'air
+-- Modele staging pour les donnees de pollution de l'air
 {{ config(materialized='view')}}
 
 SELECT

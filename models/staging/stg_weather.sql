@@ -1,4 +1,4 @@
--- Modèle staging pour les données météorologiques
+-- Modele staging pour les donnees meteorologiques
 {{ config(materialized='view')}}
 
 SELECT

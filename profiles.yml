@@ -1,11 +1,12 @@
-air-meteo-profile:
+air_meteo_profile:
   target: dev
   outputs:
     dev:
       type: postgres
-      host: postgres
+      host: bdd-air-meteo-container
       user: postgres
-      password: airmeteo
+      password: air-meteo
       port: 5432
       dbname: air_meteo_db
       schema: public
+      client_encoding: utf8

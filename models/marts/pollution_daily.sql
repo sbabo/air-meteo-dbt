@@ -1,4 +1,4 @@
--- Table journalière des polluants atmosphériques
+-- Table journaliere des polluants atmospheriques
 {{ config(materialized='view')}}
 
 SELECT

@@ -1,4 +1,4 @@
--- Table journalière des données météorologiques
+-- Table journaliere des donnees meteorologiques
 {{ config(materialized='view')}}
 
 SELECT

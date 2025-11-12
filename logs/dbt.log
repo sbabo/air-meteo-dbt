@@ -1,0 +1,1487 @@
+[0m09:46:44.399523 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028A47844590>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028A48204F50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028A4886BD90>]}
+
+
+============================== 09:46:44.404088 | 1fa4f7ab-f3f7-447d-b41a-3bff015681dc ==============================
+[0m09:46:44.404088 [info ] [MainThread]: Running with dbt=1.10.13
+[0m09:46:44.404836 [debug] [MainThread]: running dbt with arguments {'log_format': 'default', 'no_print': 'None', 'use_colors': 'True', 'printer_width': '80', 'target_path': 'None', 'warn_error': 'None', 'indirect_selection': 'eager', 'fail_fast': 'False', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True', 'log_path': 'logs', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'partial_parse': 'True', 'use_experimental_parser': 'False', 'version_check': 'True', 'quiet': 'False', 'introspect': 'True', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'profiles_dir': 'C:\\Users\\Samuel\\Documents\\Personnel\\Projets\\air-meteo-dbt', 'invocation_command': 'dbt debug', 'cache_selected_only': 'False', 'write_json': 'True'}
+[0m09:46:44.420009 [info ] [MainThread]: dbt version: 1.10.13
+[0m09:46:44.420354 [info ] [MainThread]: python version: 3.13.2
+[0m09:46:44.420673 [info ] [MainThread]: python path: C:\Users\Samuel\env\Scripts\python.exe
+[0m09:46:44.420969 [info ] [MainThread]: os info: Windows-11-10.0.26100-SP0
+[0m09:46:44.559330 [info ] [MainThread]: Using profiles dir at C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt
+[0m09:46:44.559758 [info ] [MainThread]: Using profiles.yml file at C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt\profiles.yml
+[0m09:46:44.560088 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt\dbt_project.yml
+[0m09:46:44.561080 [info ] [MainThread]: adapter type: postgres
+[0m09:46:44.561367 [info ] [MainThread]: adapter version: 1.9.1
+[0m09:46:44.561680 [info ] [MainThread]: Configuration:
+[0m09:46:44.561952 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m09:46:44.562210 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m09:46:44.562479 [info ] [MainThread]: Required dependencies:
+[0m09:46:44.562763 [debug] [MainThread]: Executing "git --help"
+[0m09:46:44.590872 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--config-env=<name>=<envvar>] <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m09:46:44.591307 [debug] [MainThread]: STDERR: "b''"
+[0m09:46:44.591622 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m09:46:44.591934 [info ] [MainThread]: Connection:
+[0m09:46:44.592242 [info ] [MainThread]:   host: postgres
+[0m09:46:44.592629 [info ] [MainThread]:   port: 5432
+[0m09:46:44.592934 [info ] [MainThread]:   user: postgres
+[0m09:46:44.593215 [info ] [MainThread]:   database: air_meteo_db
+[0m09:46:44.593457 [info ] [MainThread]:   schema: public
+[0m09:46:44.593695 [info ] [MainThread]:   connect_timeout: 10
+[0m09:46:44.593965 [info ] [MainThread]:   role: None
+[0m09:46:44.594214 [info ] [MainThread]:   search_path: None
+[0m09:46:44.594454 [info ] [MainThread]:   keepalives_idle: 0
+[0m09:46:44.594687 [info ] [MainThread]:   sslmode: None
+[0m09:46:44.594913 [info ] [MainThread]:   sslcert: None
+[0m09:46:44.595145 [info ] [MainThread]:   sslkey: None
+[0m09:46:44.595377 [info ] [MainThread]:   sslrootcert: None
+[0m09:46:44.595605 [info ] [MainThread]:   application_name: dbt
+[0m09:46:44.595859 [info ] [MainThread]:   retries: 1
+[0m09:46:44.596294 [info ] [MainThread]: Registered adapter: postgres=1.9.1
+[0m09:46:44.818319 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m09:46:46.387238 [debug] [MainThread]: Using postgres connection "debug"
+[0m09:46:46.387577 [debug] [MainThread]: On debug: select 1 as id
+[0m09:46:46.387787 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m09:46:53.655712 [debug] [MainThread]: Postgres adapter: Got a retryable error when attempting to open a postgres connection.
+1 attempts remaining. Retrying in 0 seconds.
+Error:
+could not translate host name "postgres" to address: Name or service not known
+
+[0m09:46:56.357102 [debug] [MainThread]: Postgres adapter: Error running SQL: select 1 as id
+[0m09:46:56.357531 [debug] [MainThread]: Postgres adapter: Rolling back transaction.
+[0m09:46:56.357833 [debug] [MainThread]: On debug: No close available on handle
+[0m09:46:56.358068 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m09:46:56.358434 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m09:46:56.358764 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt\dbt_project.yml> not found
+
+[0m09:46:56.359078 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  could not translate host name "postgres" to address: Name or service not known
+  
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m09:46:56.359796 [debug] [MainThread]: Command `dbt debug` failed at 09:46:56.359709 after 12.05 seconds
+[0m09:46:56.360024 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m09:46:56.360253 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028A49DCD220>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028A49AF3770>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028A489167A0>]}
+[0m09:46:56.360531 [debug] [MainThread]: Flushing usage events
+[0m09:46:57.092651 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m09:47:25.076100 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D5F0274590>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D5F0C34F50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D5F129FD90>]}
+
+
+============================== 09:47:25.079660 | 1c2626cb-4b6a-4bc9-91c0-73188ed7f0ed ==============================
+[0m09:47:25.079660 [info ] [MainThread]: Running with dbt=1.10.13
+[0m09:47:25.080168 [debug] [MainThread]: running dbt with arguments {'log_format': 'default', 'target_path': 'None', 'invocation_command': 'dbt debug', 'no_print': 'None', 'printer_width': '80', 'warn_error': 'None', 'indirect_selection': 'eager', 'partial_parse': 'True', 'log_path': 'C:\\Users\\Samuel\\Documents\\Personnel\\Projets\\air-meteo-dbt\\logs', 'send_anonymous_usage_stats': 'True', 'fail_fast': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'use_experimental_parser': 'False', 'version_check': 'True', 'quiet': 'False', 'introspect': 'True', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'profiles_dir': 'C:\\Users\\Samuel\\Documents\\Personnel\\Projets\\air-meteo-dbt', 'use_colors': 'True', 'cache_selected_only': 'False', 'write_json': 'True'}
+[0m09:47:25.095379 [info ] [MainThread]: dbt version: 1.10.13
+[0m09:47:25.095717 [info ] [MainThread]: python version: 3.13.2
+[0m09:47:25.096028 [info ] [MainThread]: python path: C:\Users\Samuel\env\Scripts\python.exe
+[0m09:47:25.096351 [info ] [MainThread]: os info: Windows-11-10.0.26100-SP0
+[0m09:47:25.098851 [info ] [MainThread]: Using profiles dir at C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt
+[0m09:47:25.099170 [info ] [MainThread]: Using profiles.yml file at C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt\profiles.yml
+[0m09:47:25.099436 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt\dbt_project.yml
+[0m09:47:25.144042 [info ] [MainThread]: Configuration:
+[0m09:47:25.144407 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m09:47:25.144780 [info ] [MainThread]:   dbt_project.yml file [[31mERROR invalid[0m]
+[0m09:47:25.145113 [info ] [MainThread]: Required dependencies:
+[0m09:47:25.145487 [debug] [MainThread]: Executing "git --help"
+[0m09:47:25.171376 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--config-env=<name>=<envvar>] <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m09:47:25.171798 [debug] [MainThread]: STDERR: "b''"
+[0m09:47:25.172094 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m09:47:25.172400 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m09:47:25.172785 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m09:47:25.173114 [info ] [MainThread]: Profile loading failed for the following reason:
+Runtime Error
+  Could not find profile named 'air-meteo-dbt'
+
+
+[0m09:47:25.173452 [info ] [MainThread]: Project loading failed for the following reason:
+Runtime Error
+  at path ['name']: 'air-meteo-dbt' does not match '^[^\\d\\W]\\w*$'
+
+Error encountered in C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt\dbt_project.yml
+
+
+[0m09:47:25.174159 [debug] [MainThread]: Command `dbt debug` failed at 09:47:25.174067 after 0.18 seconds
+[0m09:47:25.174438 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D5F1353E10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D5F2471A30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D5F1146E00>]}
+[0m09:47:25.174730 [debug] [MainThread]: Flushing usage events
+[0m09:47:25.879725 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m09:47:41.193169 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F5A5434590>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F5A5DF4F50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F5A645BD90>]}
+
+
+============================== 09:47:41.196707 | 78fd3792-b76c-4585-b1f0-242238387183 ==============================
+[0m09:47:41.196707 [info ] [MainThread]: Running with dbt=1.10.13
+[0m09:47:41.197207 [debug] [MainThread]: running dbt with arguments {'invocation_command': 'dbt debug', 'no_print': 'None', 'target_path': 'None', 'log_format': 'default', 'cache_selected_only': 'False', 'warn_error': 'None', 'log_path': 'logs', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'indirect_selection': 'eager', 'version_check': 'True', 'use_experimental_parser': 'False', 'introspect': 'True', 'quiet': 'False', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'profiles_dir': 'C:\\Users\\Samuel\\Documents\\Personnel\\Projets\\air-meteo-dbt', 'use_colors': 'True', 'printer_width': '80', 'write_json': 'True'}
+[0m09:47:41.212262 [info ] [MainThread]: dbt version: 1.10.13
+[0m09:47:41.212605 [info ] [MainThread]: python version: 3.13.2
+[0m09:47:41.212936 [info ] [MainThread]: python path: C:\Users\Samuel\env\Scripts\python.exe
+[0m09:47:41.213215 [info ] [MainThread]: os info: Windows-11-10.0.26100-SP0
+[0m09:47:41.254486 [info ] [MainThread]: Using profiles dir at C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt
+[0m09:47:41.254868 [info ] [MainThread]: Using profiles.yml file at C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt\profiles.yml
+[0m09:47:41.255240 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt\dbt_project.yml
+[0m09:47:41.256047 [info ] [MainThread]: adapter type: postgres
+[0m09:47:41.256346 [info ] [MainThread]: adapter version: 1.9.1
+[0m09:47:41.256733 [info ] [MainThread]: Configuration:
+[0m09:47:41.257015 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m09:47:41.257295 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m09:47:41.257559 [info ] [MainThread]: Required dependencies:
+[0m09:47:41.257824 [debug] [MainThread]: Executing "git --help"
+[0m09:47:41.283312 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--config-env=<name>=<envvar>] <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m09:47:41.283739 [debug] [MainThread]: STDERR: "b''"
+[0m09:47:41.284079 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m09:47:41.284361 [info ] [MainThread]: Connection:
+[0m09:47:41.284668 [info ] [MainThread]:   host: postgres
+[0m09:47:41.284972 [info ] [MainThread]:   port: 5432
+[0m09:47:41.285222 [info ] [MainThread]:   user: postgres
+[0m09:47:41.285454 [info ] [MainThread]:   database: air_meteo_db
+[0m09:47:41.285685 [info ] [MainThread]:   schema: public
+[0m09:47:41.285914 [info ] [MainThread]:   connect_timeout: 10
+[0m09:47:41.286145 [info ] [MainThread]:   role: None
+[0m09:47:41.286371 [info ] [MainThread]:   search_path: None
+[0m09:47:41.286597 [info ] [MainThread]:   keepalives_idle: 0
+[0m09:47:41.286821 [info ] [MainThread]:   sslmode: None
+[0m09:47:41.287045 [info ] [MainThread]:   sslcert: None
+[0m09:47:41.287274 [info ] [MainThread]:   sslkey: None
+[0m09:47:41.287502 [info ] [MainThread]:   sslrootcert: None
+[0m09:47:41.287731 [info ] [MainThread]:   application_name: dbt
+[0m09:47:41.287954 [info ] [MainThread]:   retries: 1
+[0m09:47:41.288362 [info ] [MainThread]: Registered adapter: postgres=1.9.1
+[0m09:47:41.501569 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m09:47:41.564911 [debug] [MainThread]: Using postgres connection "debug"
+[0m09:47:41.565223 [debug] [MainThread]: On debug: select 1 as id
+[0m09:47:41.565428 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m09:47:48.842352 [debug] [MainThread]: Postgres adapter: Got a retryable error when attempting to open a postgres connection.
+1 attempts remaining. Retrying in 0 seconds.
+Error:
+could not translate host name "postgres" to address: Name or service not known
+
+[0m09:47:51.549171 [debug] [MainThread]: Postgres adapter: Error running SQL: select 1 as id
+[0m09:47:51.549562 [debug] [MainThread]: Postgres adapter: Rolling back transaction.
+[0m09:47:51.549841 [debug] [MainThread]: On debug: No close available on handle
+[0m09:47:51.550069 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m09:47:51.550447 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m09:47:51.550715 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt\dbt_project.yml> not found
+
+[0m09:47:51.550987 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  could not translate host name "postgres" to address: Name or service not known
+  
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m09:47:51.551720 [debug] [MainThread]: Command `dbt debug` failed at 09:47:51.551620 after 10.44 seconds
+[0m09:47:51.551951 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m09:47:51.552186 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F5A794D220>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F5A7673770>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F5A65067A0>]}
+[0m09:47:51.552486 [debug] [MainThread]: Flushing usage events
+[0m09:47:52.252347 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m09:48:03.241359 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DD8FF50590>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DD90914F50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DD90F7FD90>]}
+
+
+============================== 09:48:03.244908 | 866d2444-b440-4134-aa29-9619a92352b3 ==============================
+[0m09:48:03.244908 [info ] [MainThread]: Running with dbt=1.10.13
+[0m09:48:03.245411 [debug] [MainThread]: running dbt with arguments {'profiles_dir': 'C:\\Users\\Samuel\\.dbt', 'no_print': 'None', 'printer_width': '80', 'invocation_command': 'dbt debug', 'target_path': 'None', 'warn_error': 'None', 'indirect_selection': 'eager', 'fail_fast': 'False', 'log_path': 'logs', 'send_anonymous_usage_stats': 'True', 'partial_parse': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'use_experimental_parser': 'False', 'version_check': 'True', 'quiet': 'False', 'introspect': 'True', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'log_format': 'default', 'use_colors': 'True', 'cache_selected_only': 'False', 'write_json': 'True'}
+[0m09:48:03.260494 [info ] [MainThread]: dbt version: 1.10.13
+[0m09:48:03.260842 [info ] [MainThread]: python version: 3.13.2
+[0m09:48:03.261184 [info ] [MainThread]: python path: C:\Users\Samuel\env\Scripts\python.exe
+[0m09:48:03.261515 [info ] [MainThread]: os info: Windows-11-10.0.26100-SP0
+[0m09:48:03.307407 [info ] [MainThread]: Using profiles dir at C:\Users\Samuel\.dbt
+[0m09:48:03.307921 [info ] [MainThread]: Using profiles.yml file at C:\Users\Samuel\.dbt\profiles.yml
+[0m09:48:03.308349 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt\dbt_project.yml
+[0m09:48:03.309431 [info ] [MainThread]: adapter type: postgres
+[0m09:48:03.309738 [info ] [MainThread]: adapter version: 1.9.1
+[0m09:48:03.310116 [info ] [MainThread]: Configuration:
+[0m09:48:03.310429 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m09:48:03.310711 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m09:48:03.310951 [info ] [MainThread]: Required dependencies:
+[0m09:48:03.311212 [debug] [MainThread]: Executing "git --help"
+[0m09:48:03.339200 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--config-env=<name>=<envvar>] <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m09:48:03.339595 [debug] [MainThread]: STDERR: "b''"
+[0m09:48:03.339898 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m09:48:03.340210 [info ] [MainThread]: Connection:
+[0m09:48:03.340548 [info ] [MainThread]:   host: host.docker.internal
+[0m09:48:03.340859 [info ] [MainThread]:   port: 5434
+[0m09:48:03.341158 [info ] [MainThread]:   user: postgres
+[0m09:48:03.341452 [info ] [MainThread]:   database: destination_db
+[0m09:48:03.341694 [info ] [MainThread]:   schema: public
+[0m09:48:03.341931 [info ] [MainThread]:   connect_timeout: 10
+[0m09:48:03.342171 [info ] [MainThread]:   role: None
+[0m09:48:03.342404 [info ] [MainThread]:   search_path: None
+[0m09:48:03.342640 [info ] [MainThread]:   keepalives_idle: 0
+[0m09:48:03.342871 [info ] [MainThread]:   sslmode: None
+[0m09:48:03.343118 [info ] [MainThread]:   sslcert: None
+[0m09:48:03.343362 [info ] [MainThread]:   sslkey: None
+[0m09:48:03.343656 [info ] [MainThread]:   sslrootcert: None
+[0m09:48:03.343936 [info ] [MainThread]:   application_name: dbt
+[0m09:48:03.344188 [info ] [MainThread]:   retries: 1
+[0m09:48:03.344637 [info ] [MainThread]: Registered adapter: postgres=1.9.1
+[0m09:48:03.578636 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m09:48:03.642596 [debug] [MainThread]: Using postgres connection "debug"
+[0m09:48:03.642906 [debug] [MainThread]: On debug: select 1 as id
+[0m09:48:03.643112 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m09:48:05.691353 [debug] [MainThread]: Postgres adapter: Got a retryable error when attempting to open a postgres connection.
+1 attempts remaining. Retrying in 0 seconds.
+Error:
+connection to server at "host.docker.internal" (192.168.0.30), port 5434 failed: Connection refused (0x0000274D/10061)
+	Is the server running on that host and accepting TCP/IP connections?
+
+[0m09:48:07.742945 [debug] [MainThread]: Postgres adapter: Error running SQL: select 1 as id
+[0m09:48:07.743363 [debug] [MainThread]: Postgres adapter: Rolling back transaction.
+[0m09:48:07.743695 [debug] [MainThread]: On debug: No close available on handle
+[0m09:48:07.743922 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m09:48:07.744286 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m09:48:07.744581 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt\dbt_project.yml> not found
+
+[0m09:48:07.744904 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  connection to server at "host.docker.internal" (192.168.0.30), port 5434 failed: Connection refused (0x0000274D/10061)
+  	Is the server running on that host and accepting TCP/IP connections?
+  
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m09:48:07.745643 [debug] [MainThread]: Command `dbt debug` failed at 09:48:07.745550 after 4.60 seconds
+[0m09:48:07.745880 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m09:48:07.746128 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DD924ED220>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DD92163770>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DD910267A0>]}
+[0m09:48:07.746428 [debug] [MainThread]: Flushing usage events
+[0m09:48:08.451207 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m09:48:49.370772 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E2293B4590>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E229D74F50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E22A3DBD90>]}
+
+
+============================== 09:48:49.374380 | 8615ad34-1f0d-47e6-8edf-662ef61df1d0 ==============================
+[0m09:48:49.374380 [info ] [MainThread]: Running with dbt=1.10.13
+[0m09:48:49.374868 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'no_print': 'None', 'profiles_dir': 'C:\\Users\\Samuel\\.dbt', 'target_path': 'None', 'invocation_command': 'dbt init', 'warn_error': 'None', 'log_path': 'logs', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'indirect_selection': 'eager', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'use_experimental_parser': 'False', 'version_check': 'True', 'quiet': 'False', 'introspect': 'True', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'log_format': 'default', 'use_colors': 'True', 'cache_selected_only': 'False', 'write_json': 'True'}
+[0m09:49:09.941208 [debug] [MainThread]: Starter project path: C:\Users\Samuel\env\Lib\site-packages\dbt\include\starter_project
+[0m09:49:09.963375 [info ] [MainThread]: 
+Your new dbt project "air_meteo_dbt" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m09:49:09.963896 [info ] [MainThread]: Setting up your profile.
+[0m09:51:18.234094 [info ] [MainThread]: Profile air_meteo_dbt written to C:\Users\Samuel\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m09:51:18.235118 [debug] [MainThread]: Command `dbt init` succeeded at 09:51:18.235003 after 148.96 seconds
+[0m09:51:18.235414 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E22A48EC40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E2292A3650>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E22A283680>]}
+[0m09:51:18.235706 [debug] [MainThread]: Flushing usage events
+[0m09:51:18.960990 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m09:51:43.570263 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020EFB954590>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020EFC314F50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020EFD94BD90>]}
+
+
+============================== 09:51:43.573763 | 42e1ad7c-2454-4c1b-b9aa-cd1dc546087a ==============================
+[0m09:51:43.573763 [info ] [MainThread]: Running with dbt=1.10.13
+[0m09:51:43.574284 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'write_json': 'True', 'invocation_command': 'dbt debug', 'no_print': 'None', 'profiles_dir': 'C:\\Users\\Samuel\\.dbt', 'warn_error': 'None', 'log_path': 'logs', 'fail_fast': 'False', 'indirect_selection': 'eager', 'send_anonymous_usage_stats': 'True', 'partial_parse': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'use_experimental_parser': 'False', 'version_check': 'True', 'quiet': 'False', 'introspect': 'True', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'log_format': 'default', 'use_colors': 'True', 'cache_selected_only': 'False', 'target_path': 'None'}
+[0m09:51:43.589482 [info ] [MainThread]: dbt version: 1.10.13
+[0m09:51:43.589825 [info ] [MainThread]: python version: 3.13.2
+[0m09:51:43.590170 [info ] [MainThread]: python path: C:\Users\Samuel\env\Scripts\python.exe
+[0m09:51:43.590491 [info ] [MainThread]: os info: Windows-11-10.0.26100-SP0
+[0m09:51:43.634404 [info ] [MainThread]: Using profiles dir at C:\Users\Samuel\.dbt
+[0m09:51:43.634882 [info ] [MainThread]: Using profiles.yml file at C:\Users\Samuel\.dbt\profiles.yml
+[0m09:51:43.635271 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt\dbt_project.yml
+[0m09:51:43.635664 [error] [MainThread]: Encountered an error:
+Internal Error
+  Profile should not be None if loading profile completed
+[0m09:51:43.636385 [debug] [MainThread]: Command `dbt debug` failed at 09:51:43.636291 after 0.16 seconds
+[0m09:51:43.636654 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020EFD9FF950>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020EFDB91910>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020EFD9F7130>]}
+[0m09:51:43.636946 [debug] [MainThread]: Flushing usage events
+[0m09:51:44.355272 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m09:53:15.906060 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B8592E4590>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B859CA4F50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B85A30BD90>]}
+
+
+============================== 09:53:15.909942 | 515ec92a-de09-499c-a58e-0ad9b3fe3036 ==============================
+[0m09:53:15.909942 [info ] [MainThread]: Running with dbt=1.10.13
+[0m09:53:15.910481 [debug] [MainThread]: running dbt with arguments {'no_print': 'None', 'log_format': 'default', 'invocation_command': 'dbt debug', 'write_json': 'True', 'printer_width': '80', 'warn_error': 'None', 'log_path': 'logs', 'partial_parse': 'True', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True', 'fail_fast': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'indirect_selection': 'eager', 'version_check': 'True', 'use_experimental_parser': 'False', 'quiet': 'False', 'introspect': 'True', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'profiles_dir': 'C:\\Users\\Samuel\\Documents\\Personnel\\Projets\\air-meteo-dbt', 'use_colors': 'True', 'cache_selected_only': 'False', 'target_path': 'None'}
+[0m09:53:15.927588 [info ] [MainThread]: dbt version: 1.10.13
+[0m09:53:15.928027 [info ] [MainThread]: python version: 3.13.2
+[0m09:53:15.928359 [info ] [MainThread]: python path: C:\Users\Samuel\env\Scripts\python.exe
+[0m09:53:15.928675 [info ] [MainThread]: os info: Windows-11-10.0.26100-SP0
+[0m09:53:15.978556 [info ] [MainThread]: Using profiles dir at C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt
+[0m09:53:15.979005 [info ] [MainThread]: Using profiles.yml file at C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt\profiles.yml
+[0m09:53:15.979361 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt\dbt_project.yml
+[0m09:53:15.980286 [info ] [MainThread]: adapter type: postgres
+[0m09:53:15.980570 [info ] [MainThread]: adapter version: 1.9.1
+[0m09:53:15.980868 [info ] [MainThread]: Configuration:
+[0m09:53:15.981119 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m09:53:15.981365 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m09:53:15.981606 [info ] [MainThread]: Required dependencies:
+[0m09:53:15.981863 [debug] [MainThread]: Executing "git --help"
+[0m09:53:16.008079 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--config-env=<name>=<envvar>] <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m09:53:16.008514 [debug] [MainThread]: STDERR: "b''"
+[0m09:53:16.008821 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m09:53:16.009159 [info ] [MainThread]: Connection:
+[0m09:53:16.009521 [info ] [MainThread]:   host: postgres
+[0m09:53:16.009858 [info ] [MainThread]:   port: 5432
+[0m09:53:16.010229 [info ] [MainThread]:   user: postgres
+[0m09:53:16.010544 [info ] [MainThread]:   database: air_meteo_db
+[0m09:53:16.010795 [info ] [MainThread]:   schema: public
+[0m09:53:16.011041 [info ] [MainThread]:   connect_timeout: 10
+[0m09:53:16.011305 [info ] [MainThread]:   role: None
+[0m09:53:16.011587 [info ] [MainThread]:   search_path: None
+[0m09:53:16.011842 [info ] [MainThread]:   keepalives_idle: 0
+[0m09:53:16.012080 [info ] [MainThread]:   sslmode: None
+[0m09:53:16.012318 [info ] [MainThread]:   sslcert: None
+[0m09:53:16.012550 [info ] [MainThread]:   sslkey: None
+[0m09:53:16.012776 [info ] [MainThread]:   sslrootcert: None
+[0m09:53:16.013003 [info ] [MainThread]:   application_name: dbt
+[0m09:53:16.013229 [info ] [MainThread]:   retries: 1
+[0m09:53:16.013713 [info ] [MainThread]: Registered adapter: postgres=1.9.1
+[0m09:53:16.237072 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m09:53:16.306805 [debug] [MainThread]: Using postgres connection "debug"
+[0m09:53:16.307116 [debug] [MainThread]: On debug: select 1 as id
+[0m09:53:16.307319 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m09:53:23.562810 [debug] [MainThread]: Postgres adapter: Got a retryable error when attempting to open a postgres connection.
+1 attempts remaining. Retrying in 0 seconds.
+Error:
+could not translate host name "postgres" to address: Name or service not known
+
+[0m09:53:26.251688 [debug] [MainThread]: Postgres adapter: Error running SQL: select 1 as id
+[0m09:53:26.252084 [debug] [MainThread]: Postgres adapter: Rolling back transaction.
+[0m09:53:26.252325 [debug] [MainThread]: On debug: No close available on handle
+[0m09:53:26.252555 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m09:53:26.252965 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m09:53:26.253256 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt\dbt_project.yml> not found
+
+[0m09:53:26.253571 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  could not translate host name "postgres" to address: Name or service not known
+  
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m09:53:26.254372 [debug] [MainThread]: Command `dbt debug` failed at 09:53:26.254279 after 10.44 seconds
+[0m09:53:26.254620 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m09:53:26.254867 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B85B821220>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B85B4F3770>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B85A3B67A0>]}
+[0m09:53:26.255166 [debug] [MainThread]: Flushing usage events
+[0m09:53:26.985602 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m09:54:40.773783 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000169C5014590>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000169C59D4F50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000169C603BD90>]}
+
+
+============================== 09:54:40.777619 | 935c92c6-81a1-4e8a-a077-e6d53a73696b ==============================
+[0m09:54:40.777619 [info ] [MainThread]: Running with dbt=1.10.13
+[0m09:54:40.778119 [debug] [MainThread]: running dbt with arguments {'target_path': 'None', 'no_print': 'None', 'printer_width': '80', 'profiles_dir': 'C:\\Users\\Samuel\\Documents\\Personnel\\Projets\\air-meteo-dbt', 'invocation_command': 'dbt debug', 'warn_error': 'None', 'static_parser': 'True', 'partial_parse': 'True', 'indirect_selection': 'eager', 'send_anonymous_usage_stats': 'True', 'log_path': 'logs', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'fail_fast': 'False', 'version_check': 'True', 'use_experimental_parser': 'False', 'introspect': 'True', 'quiet': 'False', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'log_format': 'default', 'use_colors': 'True', 'cache_selected_only': 'False', 'write_json': 'True'}
+[0m09:54:40.793564 [info ] [MainThread]: dbt version: 1.10.13
+[0m09:54:40.793883 [info ] [MainThread]: python version: 3.13.2
+[0m09:54:40.794153 [info ] [MainThread]: python path: C:\Users\Samuel\env\Scripts\python.exe
+[0m09:54:40.794407 [info ] [MainThread]: os info: Windows-11-10.0.26100-SP0
+[0m09:54:40.836936 [info ] [MainThread]: Using profiles dir at C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt
+[0m09:54:40.837352 [info ] [MainThread]: Using profiles.yml file at C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt\profiles.yml
+[0m09:54:40.837741 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt\dbt_project.yml
+[0m09:54:40.838492 [info ] [MainThread]: adapter type: postgres
+[0m09:54:40.838762 [info ] [MainThread]: adapter version: 1.9.1
+[0m09:54:40.839048 [info ] [MainThread]: Configuration:
+[0m09:54:40.839303 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m09:54:40.839542 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m09:54:40.839778 [info ] [MainThread]: Required dependencies:
+[0m09:54:40.840030 [debug] [MainThread]: Executing "git --help"
+[0m09:54:40.865382 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--config-env=<name>=<envvar>] <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m09:54:40.865782 [debug] [MainThread]: STDERR: "b''"
+[0m09:54:40.866076 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m09:54:40.866371 [info ] [MainThread]: Connection:
+[0m09:54:40.866785 [info ] [MainThread]:   host: localhost
+[0m09:54:40.867129 [info ] [MainThread]:   port: 5432
+[0m09:54:40.867424 [info ] [MainThread]:   user: postgres
+[0m09:54:40.867668 [info ] [MainThread]:   database: air_meteo_db
+[0m09:54:40.867904 [info ] [MainThread]:   schema: public
+[0m09:54:40.868139 [info ] [MainThread]:   connect_timeout: 10
+[0m09:54:40.868373 [info ] [MainThread]:   role: None
+[0m09:54:40.868604 [info ] [MainThread]:   search_path: None
+[0m09:54:40.868832 [info ] [MainThread]:   keepalives_idle: 0
+[0m09:54:40.869061 [info ] [MainThread]:   sslmode: None
+[0m09:54:40.869351 [info ] [MainThread]:   sslcert: None
+[0m09:54:40.869634 [info ] [MainThread]:   sslkey: None
+[0m09:54:40.869867 [info ] [MainThread]:   sslrootcert: None
+[0m09:54:40.870091 [info ] [MainThread]:   application_name: dbt
+[0m09:54:40.870312 [info ] [MainThread]:   retries: 1
+[0m09:54:40.870720 [info ] [MainThread]: Registered adapter: postgres=1.9.1
+[0m09:54:41.089626 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m09:54:41.152161 [debug] [MainThread]: Using postgres connection "debug"
+[0m09:54:41.152461 [debug] [MainThread]: On debug: select 1 as id
+[0m09:54:41.152664 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m09:54:41.271511 [debug] [MainThread]: Postgres adapter: Error running SQL: select 1 as id
+[0m09:54:41.271859 [debug] [MainThread]: Postgres adapter: Rolling back transaction.
+[0m09:54:41.272087 [debug] [MainThread]: On debug: No close available on handle
+[0m09:54:41.272303 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m09:54:41.272698 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m09:54:41.272995 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt\dbt_project.yml> not found
+
+[0m09:54:41.273258 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  'utf-8' codec can't decode byte 0xe9 in position 103: invalid continuation byte
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m09:54:41.273978 [debug] [MainThread]: Command `dbt debug` failed at 09:54:41.273887 after 0.60 seconds
+[0m09:54:41.274220 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m09:54:41.274459 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000169C75BD220>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000169C72E3770>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000169C60E67A0>]}
+[0m09:54:41.274749 [debug] [MainThread]: Flushing usage events
+[0m09:54:41.984594 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m09:55:57.819435 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000206282F4590>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020628CB4F50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002062931BD90>]}
+
+
+============================== 09:55:57.823009 | df47613d-1b51-443b-94ef-81576eda3796 ==============================
+[0m09:55:57.823009 [info ] [MainThread]: Running with dbt=1.10.13
+[0m09:55:57.823467 [debug] [MainThread]: running dbt with arguments {'profiles_dir': 'C:\\Users\\Samuel\\Documents\\Personnel\\Projets\\air-meteo-dbt', 'printer_width': '80', 'no_print': 'None', 'invocation_command': 'dbt debug', 'target_path': 'None', 'warn_error': 'None', 'static_parser': 'True', 'fail_fast': 'False', 'log_path': 'logs', 'send_anonymous_usage_stats': 'True', 'partial_parse': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'version_check': 'True', 'quiet': 'False', 'introspect': 'True', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'log_format': 'default', 'use_colors': 'True', 'cache_selected_only': 'False', 'write_json': 'True'}
+[0m09:55:57.838567 [info ] [MainThread]: dbt version: 1.10.13
+[0m09:55:57.838913 [info ] [MainThread]: python version: 3.13.2
+[0m09:55:57.839260 [info ] [MainThread]: python path: C:\Users\Samuel\env\Scripts\python.exe
+[0m09:55:57.839552 [info ] [MainThread]: os info: Windows-11-10.0.26100-SP0
+[0m09:55:57.881763 [info ] [MainThread]: Using profiles dir at C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt
+[0m09:55:57.882167 [info ] [MainThread]: Using profiles.yml file at C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt\profiles.yml
+[0m09:55:57.882501 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt\dbt_project.yml
+[0m09:55:57.883319 [info ] [MainThread]: adapter type: postgres
+[0m09:55:57.883612 [info ] [MainThread]: adapter version: 1.9.1
+[0m09:55:57.883901 [info ] [MainThread]: Configuration:
+[0m09:55:57.884145 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m09:55:57.884387 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m09:55:57.884619 [info ] [MainThread]: Required dependencies:
+[0m09:55:57.884883 [debug] [MainThread]: Executing "git --help"
+[0m09:55:57.910265 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--config-env=<name>=<envvar>] <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m09:55:57.910691 [debug] [MainThread]: STDERR: "b''"
+[0m09:55:57.910980 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m09:55:57.911301 [info ] [MainThread]: Connection:
+[0m09:55:57.911651 [info ] [MainThread]:   host: localhost
+[0m09:55:57.911963 [info ] [MainThread]:   port: 5432
+[0m09:55:57.912284 [info ] [MainThread]:   user: postgres
+[0m09:55:57.912594 [info ] [MainThread]:   database: air_meteo_db
+[0m09:55:57.912887 [info ] [MainThread]:   schema: public
+[0m09:55:57.913172 [info ] [MainThread]:   connect_timeout: 10
+[0m09:55:57.913451 [info ] [MainThread]:   role: None
+[0m09:55:57.913687 [info ] [MainThread]:   search_path: None
+[0m09:55:57.913918 [info ] [MainThread]:   keepalives_idle: 0
+[0m09:55:57.914144 [info ] [MainThread]:   sslmode: None
+[0m09:55:57.914376 [info ] [MainThread]:   sslcert: None
+[0m09:55:57.914629 [info ] [MainThread]:   sslkey: None
+[0m09:55:57.914856 [info ] [MainThread]:   sslrootcert: None
+[0m09:55:57.915080 [info ] [MainThread]:   application_name: dbt
+[0m09:55:57.915353 [info ] [MainThread]:   retries: 1
+[0m09:55:57.915867 [info ] [MainThread]: Registered adapter: postgres=1.9.1
+[0m09:55:58.137387 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m09:55:58.199886 [debug] [MainThread]: Using postgres connection "debug"
+[0m09:55:58.200192 [debug] [MainThread]: On debug: select 1 as id
+[0m09:55:58.200398 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m09:55:58.239673 [debug] [MainThread]: Postgres adapter: Error running SQL: select 1 as id
+[0m09:55:58.240043 [debug] [MainThread]: Postgres adapter: Rolling back transaction.
+[0m09:55:58.240323 [debug] [MainThread]: On debug: No close available on handle
+[0m09:55:58.240556 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m09:55:58.240951 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m09:55:58.241314 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt\dbt_project.yml> not found
+
+[0m09:55:58.241600 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  'utf-8' codec can't decode byte 0xe9 in position 103: invalid continuation byte
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m09:55:58.242398 [debug] [MainThread]: Command `dbt debug` failed at 09:55:58.242300 after 0.51 seconds
+[0m09:55:58.242641 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m09:55:58.242909 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002062A80D220>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002062A533770>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000206293C67A0>]}
+[0m09:55:58.243204 [debug] [MainThread]: Flushing usage events
+[0m09:55:58.945882 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m09:56:34.857038 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000218F56E4590>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000218F60A4F50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000218F76DBD90>]}
+
+
+============================== 09:56:34.860592 | 68ed593b-46e6-4ae2-8eca-f6f3a61399d0 ==============================
+[0m09:56:34.860592 [info ] [MainThread]: Running with dbt=1.10.13
+[0m09:56:34.861102 [debug] [MainThread]: running dbt with arguments {'profiles_dir': 'C:\\Users\\Samuel\\Documents\\Personnel\\Projets\\air-meteo-dbt', 'printer_width': '80', 'use_colors': 'True', 'write_json': 'True', 'log_format': 'default', 'warn_error': 'None', 'indirect_selection': 'eager', 'fail_fast': 'False', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True', 'partial_parse': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_path': 'C:\\Users\\Samuel\\Documents\\Personnel\\Projets\\air-meteo-dbt\\logs', 'use_experimental_parser': 'False', 'version_check': 'True', 'introspect': 'True', 'quiet': 'False', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'no_print': 'None', 'invocation_command': 'dbt debug', 'cache_selected_only': 'False', 'target_path': 'None'}
+[0m09:56:34.876297 [info ] [MainThread]: dbt version: 1.10.13
+[0m09:56:34.876647 [info ] [MainThread]: python version: 3.13.2
+[0m09:56:34.876978 [info ] [MainThread]: python path: C:\Users\Samuel\env\Scripts\python.exe
+[0m09:56:34.877296 [info ] [MainThread]: os info: Windows-11-10.0.26100-SP0
+[0m09:56:34.879915 [info ] [MainThread]: Using profiles dir at C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt
+[0m09:56:34.880198 [info ] [MainThread]: Using profiles.yml file at C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt\profiles.yml
+[0m09:56:34.880474 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt\dbt_project.yml
+[0m09:56:34.925643 [info ] [MainThread]: Configuration:
+[0m09:56:34.925986 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m09:56:34.926273 [info ] [MainThread]:   dbt_project.yml file [[31mERROR invalid[0m]
+[0m09:56:34.926574 [info ] [MainThread]: Required dependencies:
+[0m09:56:34.926905 [debug] [MainThread]: Executing "git --help"
+[0m09:56:34.952591 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--config-env=<name>=<envvar>] <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m09:56:34.953003 [debug] [MainThread]: STDERR: "b''"
+[0m09:56:34.953298 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m09:56:34.953601 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m09:56:34.953972 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m09:56:34.954317 [info ] [MainThread]: Profile loading failed for the following reason:
+Runtime Error
+  Could not find profile named 'air-meteo-dbt'
+
+
+[0m09:56:34.954664 [info ] [MainThread]: Project loading failed for the following reason:
+Runtime Error
+  at path ['name']: 'air-meteo-dbt' does not match '^[^\\d\\W]\\w*$'
+
+Error encountered in C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt\dbt_project.yml
+
+
+[0m09:56:34.955374 [debug] [MainThread]: Command `dbt debug` failed at 09:56:34.955281 after 0.18 seconds
+[0m09:56:34.955655 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000218F778FE10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000218F7881A30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000218F65B2E00>]}
+[0m09:56:34.955949 [debug] [MainThread]: Flushing usage events
+[0m09:56:35.668161 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m09:57:11.609118 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000269919A0590>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026992360F50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000269929CBD90>]}
+
+
+============================== 09:57:11.612661 | 05092a02-4f83-41ac-bf57-e2dc4fa02d67 ==============================
+[0m09:57:11.612661 [info ] [MainThread]: Running with dbt=1.10.13
+[0m09:57:11.613165 [debug] [MainThread]: running dbt with arguments {'use_colors': 'True', 'log_format': 'default', 'target_path': 'None', 'cache_selected_only': 'False', 'no_print': 'None', 'warn_error': 'None', 'static_parser': 'True', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'log_path': 'C:\\Users\\Samuel\\Documents\\Personnel\\Projets\\air-meteo-dbt\\logs', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'version_check': 'True', 'introspect': 'True', 'quiet': 'False', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'profiles_dir': 'C:\\Users\\Samuel\\Documents\\Personnel\\Projets\\air-meteo-dbt', 'invocation_command': 'dbt debug', 'printer_width': '80', 'write_json': 'True'}
+[0m09:57:11.628096 [info ] [MainThread]: dbt version: 1.10.13
+[0m09:57:11.628438 [info ] [MainThread]: python version: 3.13.2
+[0m09:57:11.628757 [info ] [MainThread]: python path: C:\Users\Samuel\env\Scripts\python.exe
+[0m09:57:11.629061 [info ] [MainThread]: os info: Windows-11-10.0.26100-SP0
+[0m09:57:11.673071 [info ] [MainThread]: Using profiles dir at C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt
+[0m09:57:11.673489 [info ] [MainThread]: Using profiles.yml file at C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt\profiles.yml
+[0m09:57:11.673840 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt\dbt_project.yml
+[0m09:57:11.674621 [info ] [MainThread]: adapter type: postgres
+[0m09:57:11.674907 [info ] [MainThread]: adapter version: 1.9.1
+[0m09:57:11.720491 [info ] [MainThread]: Configuration:
+[0m09:57:11.720919 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m09:57:11.721287 [info ] [MainThread]:   dbt_project.yml file [[31mERROR invalid[0m]
+[0m09:57:11.721621 [info ] [MainThread]: Required dependencies:
+[0m09:57:11.721964 [debug] [MainThread]: Executing "git --help"
+[0m09:57:11.748389 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--config-env=<name>=<envvar>] <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m09:57:11.748761 [debug] [MainThread]: STDERR: "b''"
+[0m09:57:11.749052 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m09:57:11.749351 [info ] [MainThread]: Connection:
+[0m09:57:11.749705 [info ] [MainThread]:   host: localhost
+[0m09:57:11.749991 [info ] [MainThread]:   port: 5432
+[0m09:57:11.750294 [info ] [MainThread]:   user: postgres
+[0m09:57:11.750586 [info ] [MainThread]:   database: air_meteo_db
+[0m09:57:11.750828 [info ] [MainThread]:   schema: public
+[0m09:57:11.751062 [info ] [MainThread]:   connect_timeout: 10
+[0m09:57:11.751293 [info ] [MainThread]:   role: None
+[0m09:57:11.751526 [info ] [MainThread]:   search_path: None
+[0m09:57:11.751754 [info ] [MainThread]:   keepalives_idle: 0
+[0m09:57:11.751978 [info ] [MainThread]:   sslmode: None
+[0m09:57:11.752208 [info ] [MainThread]:   sslcert: None
+[0m09:57:11.752436 [info ] [MainThread]:   sslkey: None
+[0m09:57:11.752662 [info ] [MainThread]:   sslrootcert: None
+[0m09:57:11.752887 [info ] [MainThread]:   application_name: dbt
+[0m09:57:11.753113 [info ] [MainThread]:   retries: 1
+[0m09:57:11.753527 [info ] [MainThread]: Registered adapter: postgres=1.9.1
+[0m09:57:11.979329 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m09:57:12.042010 [debug] [MainThread]: Using postgres connection "debug"
+[0m09:57:12.042329 [debug] [MainThread]: On debug: select 1 as id
+[0m09:57:12.042577 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m09:57:12.179861 [debug] [MainThread]: Postgres adapter: Error running SQL: select 1 as id
+[0m09:57:12.180226 [debug] [MainThread]: Postgres adapter: Rolling back transaction.
+[0m09:57:12.180477 [debug] [MainThread]: On debug: No close available on handle
+[0m09:57:12.180692 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m09:57:12.181087 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m09:57:12.181511 [info ] [MainThread]: Project loading failed for the following reason:
+Runtime Error
+  at path ['name']: 'air-meteo-dbt' does not match '^[^\\d\\W]\\w*$'
+
+Error encountered in C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt\dbt_project.yml
+
+
+[0m09:57:12.181821 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  'utf-8' codec can't decode byte 0xe9 in position 103: invalid continuation byte
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m09:57:12.182565 [debug] [MainThread]: Command `dbt debug` failed at 09:57:12.182469 after 0.67 seconds
+[0m09:57:12.182802 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m09:57:12.183034 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026993F4C770>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026993C43530>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026992873680>]}
+[0m09:57:12.183319 [debug] [MainThread]: Flushing usage events
+[0m09:57:12.989107 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m09:57:27.726100 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000299A9134590>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000299A9AF4F50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000299AA15BD90>]}
+
+
+============================== 09:57:27.729626 | f810a5a8-e4c1-4d11-a41c-32936256c6a3 ==============================
+[0m09:57:27.729626 [info ] [MainThread]: Running with dbt=1.10.13
+[0m09:57:27.730137 [debug] [MainThread]: running dbt with arguments {'profiles_dir': 'C:\\Users\\Samuel\\Documents\\Personnel\\Projets\\air-meteo-dbt', 'target_path': 'None', 'printer_width': '80', 'log_format': 'default', 'invocation_command': 'dbt debug', 'warn_error': 'None', 'log_path': 'C:\\Users\\Samuel\\Documents\\Personnel\\Projets\\air-meteo-dbt\\logs', 'partial_parse': 'True', 'fail_fast': 'False', 'send_anonymous_usage_stats': 'True', 'indirect_selection': 'eager', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'version_check': 'True', 'use_experimental_parser': 'False', 'quiet': 'False', 'introspect': 'True', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'no_print': 'None', 'use_colors': 'True', 'cache_selected_only': 'False', 'write_json': 'True'}
+[0m09:57:27.744956 [info ] [MainThread]: dbt version: 1.10.13
+[0m09:57:27.745296 [info ] [MainThread]: python version: 3.13.2
+[0m09:57:27.745613 [info ] [MainThread]: python path: C:\Users\Samuel\env\Scripts\python.exe
+[0m09:57:27.745937 [info ] [MainThread]: os info: Windows-11-10.0.26100-SP0
+[0m09:57:27.748502 [info ] [MainThread]: Using profiles dir at C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt
+[0m09:57:27.748813 [info ] [MainThread]: Using profiles.yml file at C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt\profiles.yml
+[0m09:57:27.749139 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt\dbt_project.yml
+[0m09:57:27.793810 [info ] [MainThread]: Configuration:
+[0m09:57:27.794176 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m09:57:27.794560 [info ] [MainThread]:   dbt_project.yml file [[31mERROR invalid[0m]
+[0m09:57:27.794887 [info ] [MainThread]: Required dependencies:
+[0m09:57:27.795162 [debug] [MainThread]: Executing "git --help"
+[0m09:57:27.821103 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--config-env=<name>=<envvar>] <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m09:57:27.821484 [debug] [MainThread]: STDERR: "b''"
+[0m09:57:27.821816 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m09:57:27.822150 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m09:57:27.822535 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m09:57:27.822844 [info ] [MainThread]: Profile loading failed for the following reason:
+Runtime Error
+  Could not find profile named 'air-meteo-dbt'
+
+
+[0m09:57:27.823116 [info ] [MainThread]: Project loading failed for the following reason:
+Runtime Error
+  at path ['name']: 'air-meteo-dbt' does not match '^[^\\d\\W]\\w*$'
+
+Error encountered in C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt\dbt_project.yml
+
+
+[0m09:57:27.823797 [debug] [MainThread]: Command `dbt debug` failed at 09:57:27.823706 after 0.18 seconds
+[0m09:57:27.824074 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000299AA20FE10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000299AB351A30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000299AA002E00>]}
+[0m09:57:27.824362 [debug] [MainThread]: Flushing usage events
+[0m09:57:28.536191 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m09:58:33.391967 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002CA71AA4590>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002CA72464F50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002CA72ACFD90>]}
+
+
+============================== 09:58:33.395552 | 55589da4-5d98-4784-9ca8-483f474963d1 ==============================
+[0m09:58:33.395552 [info ] [MainThread]: Running with dbt=1.10.13
+[0m09:58:33.396057 [debug] [MainThread]: running dbt with arguments {'use_colors': 'True', 'target_path': 'None', 'cache_selected_only': 'False', 'no_print': 'None', 'log_format': 'default', 'warn_error': 'None', 'log_path': 'C:\\Users\\Samuel\\Documents\\Personnel\\Projets\\air-meteo-dbt\\logs', 'partial_parse': 'True', 'indirect_selection': 'eager', 'send_anonymous_usage_stats': 'True', 'fail_fast': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'use_experimental_parser': 'False', 'version_check': 'True', 'introspect': 'True', 'quiet': 'False', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'profiles_dir': 'C:\\Users\\Samuel\\Documents\\Personnel\\Projets\\air-meteo-dbt', 'invocation_command': 'dbt debug', 'printer_width': '80', 'write_json': 'True'}
+[0m09:58:33.411209 [info ] [MainThread]: dbt version: 1.10.13
+[0m09:58:33.411551 [info ] [MainThread]: python version: 3.13.2
+[0m09:58:33.411873 [info ] [MainThread]: python path: C:\Users\Samuel\env\Scripts\python.exe
+[0m09:58:33.412168 [info ] [MainThread]: os info: Windows-11-10.0.26100-SP0
+[0m09:58:33.455352 [info ] [MainThread]: Using profiles dir at C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt
+[0m09:58:33.455822 [info ] [MainThread]: Using profiles.yml file at C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt\profiles.yml
+[0m09:58:33.456201 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt\dbt_project.yml
+[0m09:58:33.457225 [info ] [MainThread]: adapter type: postgres
+[0m09:58:33.457514 [info ] [MainThread]: adapter version: 1.9.1
+[0m09:58:33.503607 [info ] [MainThread]: Configuration:
+[0m09:58:33.503999 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m09:58:33.504333 [info ] [MainThread]:   dbt_project.yml file [[31mERROR invalid[0m]
+[0m09:58:33.504640 [info ] [MainThread]: Required dependencies:
+[0m09:58:33.504909 [debug] [MainThread]: Executing "git --help"
+[0m09:58:33.531172 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--config-env=<name>=<envvar>] <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m09:58:33.531593 [debug] [MainThread]: STDERR: "b''"
+[0m09:58:33.531896 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m09:58:33.532204 [info ] [MainThread]: Connection:
+[0m09:58:33.532548 [info ] [MainThread]:   host: localhost
+[0m09:58:33.532894 [info ] [MainThread]:   port: 5432
+[0m09:58:33.533208 [info ] [MainThread]:   user: postgres
+[0m09:58:33.533464 [info ] [MainThread]:   database: air_meteo_db
+[0m09:58:33.533711 [info ] [MainThread]:   schema: public
+[0m09:58:33.533953 [info ] [MainThread]:   connect_timeout: 10
+[0m09:58:33.534198 [info ] [MainThread]:   role: None
+[0m09:58:33.534434 [info ] [MainThread]:   search_path: None
+[0m09:58:33.534668 [info ] [MainThread]:   keepalives_idle: 0
+[0m09:58:33.534907 [info ] [MainThread]:   sslmode: None
+[0m09:58:33.535141 [info ] [MainThread]:   sslcert: None
+[0m09:58:33.535375 [info ] [MainThread]:   sslkey: None
+[0m09:58:33.535606 [info ] [MainThread]:   sslrootcert: None
+[0m09:58:33.535881 [info ] [MainThread]:   application_name: dbt
+[0m09:58:33.536212 [info ] [MainThread]:   retries: 1
+[0m09:58:33.536714 [info ] [MainThread]: Registered adapter: postgres=1.9.1
+[0m09:58:33.761556 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m09:58:33.823249 [debug] [MainThread]: Using postgres connection "debug"
+[0m09:58:33.823549 [debug] [MainThread]: On debug: select 1 as id
+[0m09:58:33.823759 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m09:58:33.862394 [debug] [MainThread]: Postgres adapter: Error running SQL: select 1 as id
+[0m09:58:33.862734 [debug] [MainThread]: Postgres adapter: Rolling back transaction.
+[0m09:58:33.862972 [debug] [MainThread]: On debug: No close available on handle
+[0m09:58:33.863188 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m09:58:33.863549 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m09:58:33.863977 [info ] [MainThread]: Project loading failed for the following reason:
+Runtime Error
+  at path ['name']: 'air-meteo-dbt' does not match '^[^\\d\\W]\\w*$'
+
+Error encountered in C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt\dbt_project.yml
+
+
+[0m09:58:33.864342 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  'utf-8' codec can't decode byte 0xe9 in position 103: invalid continuation byte
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m09:58:33.865115 [debug] [MainThread]: Command `dbt debug` failed at 09:58:33.865014 after 0.57 seconds
+[0m09:58:33.865359 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m09:58:33.865601 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002CA740DC770>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002CA73DD7530>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002CA72977680>]}
+[0m09:58:33.865895 [debug] [MainThread]: Flushing usage events
+[0m09:58:34.589166 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m09:59:19.732243 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001396B2E4590>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001396BCA0F50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001396C30BD90>]}
+
+
+============================== 09:59:19.735909 | dedadbec-aa3d-48d4-a01a-488a92be7038 ==============================
+[0m09:59:19.735909 [info ] [MainThread]: Running with dbt=1.10.13
+[0m09:59:19.736424 [debug] [MainThread]: running dbt with arguments {'log_format': 'default', 'invocation_command': 'dbt debug', 'target_path': 'None', 'cache_selected_only': 'False', 'profiles_dir': 'C:\\Users\\Samuel\\Documents\\Personnel\\Projets\\air-meteo-dbt', 'warn_error': 'None', 'static_parser': 'True', 'partial_parse': 'True', 'indirect_selection': 'eager', 'send_anonymous_usage_stats': 'True', 'fail_fast': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_path': 'C:\\Users\\Samuel\\Documents\\Personnel\\Projets\\air-meteo-dbt\\logs', 'use_experimental_parser': 'False', 'version_check': 'True', 'quiet': 'False', 'introspect': 'True', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'no_print': 'None', 'use_colors': 'True', 'printer_width': '80', 'write_json': 'True'}
+[0m09:59:19.751532 [info ] [MainThread]: dbt version: 1.10.13
+[0m09:59:19.751874 [info ] [MainThread]: python version: 3.13.2
+[0m09:59:19.752199 [info ] [MainThread]: python path: C:\Users\Samuel\env\Scripts\python.exe
+[0m09:59:19.752485 [info ] [MainThread]: os info: Windows-11-10.0.26100-SP0
+[0m09:59:19.795764 [info ] [MainThread]: Using profiles dir at C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt
+[0m09:59:19.796171 [info ] [MainThread]: Using profiles.yml file at C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt\profiles.yml
+[0m09:59:19.796555 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt\dbt_project.yml
+[0m09:59:19.797294 [info ] [MainThread]: adapter type: postgres
+[0m09:59:19.797572 [info ] [MainThread]: adapter version: 1.9.1
+[0m09:59:19.869700 [info ] [MainThread]: Configuration:
+[0m09:59:19.870105 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m09:59:19.870485 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m09:59:19.870827 [info ] [MainThread]: Required dependencies:
+[0m09:59:19.871115 [debug] [MainThread]: Executing "git --help"
+[0m09:59:19.896557 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--config-env=<name>=<envvar>] <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m09:59:19.896971 [debug] [MainThread]: STDERR: "b''"
+[0m09:59:19.897281 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m09:59:19.897584 [info ] [MainThread]: Connection:
+[0m09:59:19.897915 [info ] [MainThread]:   host: localhost
+[0m09:59:19.898255 [info ] [MainThread]:   port: 5432
+[0m09:59:19.898582 [info ] [MainThread]:   user: postgres
+[0m09:59:19.898881 [info ] [MainThread]:   database: air_meteo_db
+[0m09:59:19.899124 [info ] [MainThread]:   schema: public
+[0m09:59:19.899363 [info ] [MainThread]:   connect_timeout: 10
+[0m09:59:19.899600 [info ] [MainThread]:   role: None
+[0m09:59:19.899837 [info ] [MainThread]:   search_path: None
+[0m09:59:19.900069 [info ] [MainThread]:   keepalives_idle: 0
+[0m09:59:19.900303 [info ] [MainThread]:   sslmode: None
+[0m09:59:19.900532 [info ] [MainThread]:   sslcert: None
+[0m09:59:19.900765 [info ] [MainThread]:   sslkey: None
+[0m09:59:19.900993 [info ] [MainThread]:   sslrootcert: None
+[0m09:59:19.901218 [info ] [MainThread]:   application_name: dbt
+[0m09:59:19.901500 [info ] [MainThread]:   retries: 1
+[0m09:59:19.901962 [info ] [MainThread]: Registered adapter: postgres=1.9.1
+[0m09:59:20.129978 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m09:59:20.193205 [debug] [MainThread]: Using postgres connection "debug"
+[0m09:59:20.193506 [debug] [MainThread]: On debug: select 1 as id
+[0m09:59:20.193710 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m09:59:20.231884 [debug] [MainThread]: Postgres adapter: Error running SQL: select 1 as id
+[0m09:59:20.232266 [debug] [MainThread]: Postgres adapter: Rolling back transaction.
+[0m09:59:20.232549 [debug] [MainThread]: On debug: No close available on handle
+[0m09:59:20.232812 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m09:59:20.233170 [info ] [MainThread]: [31m1 check failed:[0m
+[0m09:59:20.233543 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  'utf-8' codec can't decode byte 0xe9 in position 103: invalid continuation byte
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m09:59:20.234505 [debug] [MainThread]: Command `dbt debug` failed at 09:59:20.234385 after 0.60 seconds
+[0m09:59:20.234802 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m09:59:20.235055 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001396D8A16E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001396D5E3410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001396C3B5BF0>]}
+[0m09:59:20.235349 [debug] [MainThread]: Flushing usage events
+[0m09:59:20.947383 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m09:59:34.148307 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CD7E1C4590>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CD7EB84F50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CD7F1EBD90>]}
+
+
+============================== 09:59:34.151826 | ef888b06-6d5d-4370-8405-eb058a42929e ==============================
+[0m09:59:34.151826 [info ] [MainThread]: Running with dbt=1.10.13
+[0m09:59:34.152339 [debug] [MainThread]: running dbt with arguments {'invocation_command': 'dbt debug', 'no_print': 'None', 'target_path': 'None', 'log_format': 'default', 'cache_selected_only': 'False', 'warn_error': 'None', 'static_parser': 'True', 'fail_fast': 'False', 'log_path': 'C:\\Users\\Samuel\\Documents\\Personnel\\Projets\\air-meteo-dbt\\logs', 'send_anonymous_usage_stats': 'True', 'partial_parse': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'version_check': 'True', 'introspect': 'True', 'quiet': 'False', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'profiles_dir': 'C:\\Users\\Samuel\\Documents\\Personnel\\Projets\\air-meteo-dbt', 'use_colors': 'True', 'printer_width': '80', 'write_json': 'True'}
+[0m09:59:34.167655 [info ] [MainThread]: dbt version: 1.10.13
+[0m09:59:34.167979 [info ] [MainThread]: python version: 3.13.2
+[0m09:59:34.168253 [info ] [MainThread]: python path: C:\Users\Samuel\env\Scripts\python.exe
+[0m09:59:34.168507 [info ] [MainThread]: os info: Windows-11-10.0.26100-SP0
+[0m09:59:34.213528 [info ] [MainThread]: Using profiles dir at C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt
+[0m09:59:34.213966 [info ] [MainThread]: Using profiles.yml file at C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt\profiles.yml
+[0m09:59:34.214272 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt\dbt_project.yml
+[0m09:59:34.215256 [info ] [MainThread]: adapter type: postgres
+[0m09:59:34.215545 [info ] [MainThread]: adapter version: 1.9.1
+[0m09:59:34.292479 [info ] [MainThread]: Configuration:
+[0m09:59:34.292933 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m09:59:34.293288 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m09:59:34.293631 [info ] [MainThread]: Required dependencies:
+[0m09:59:34.293972 [debug] [MainThread]: Executing "git --help"
+[0m09:59:34.321653 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--config-env=<name>=<envvar>] <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m09:59:34.322076 [debug] [MainThread]: STDERR: "b''"
+[0m09:59:34.322374 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m09:59:34.322679 [info ] [MainThread]: Connection:
+[0m09:59:34.323034 [info ] [MainThread]:   host: localhost
+[0m09:59:34.323365 [info ] [MainThread]:   port: 5432
+[0m09:59:34.323660 [info ] [MainThread]:   user: postgres
+[0m09:59:34.323948 [info ] [MainThread]:   database: air_meteo_db
+[0m09:59:34.324239 [info ] [MainThread]:   schema: public
+[0m09:59:34.324477 [info ] [MainThread]:   connect_timeout: 10
+[0m09:59:34.324716 [info ] [MainThread]:   role: None
+[0m09:59:34.324954 [info ] [MainThread]:   search_path: None
+[0m09:59:34.325189 [info ] [MainThread]:   keepalives_idle: 0
+[0m09:59:34.325420 [info ] [MainThread]:   sslmode: None
+[0m09:59:34.325690 [info ] [MainThread]:   sslcert: None
+[0m09:59:34.325998 [info ] [MainThread]:   sslkey: None
+[0m09:59:34.326329 [info ] [MainThread]:   sslrootcert: None
+[0m09:59:34.326654 [info ] [MainThread]:   application_name: dbt
+[0m09:59:34.326913 [info ] [MainThread]:   retries: 1
+[0m09:59:34.327374 [info ] [MainThread]: Registered adapter: postgres=1.9.1
+[0m09:59:34.566968 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m09:59:34.630074 [debug] [MainThread]: Using postgres connection "debug"
+[0m09:59:34.630390 [debug] [MainThread]: On debug: select 1 as id
+[0m09:59:34.630602 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m09:59:34.670282 [debug] [MainThread]: Postgres adapter: Error running SQL: select 1 as id
+[0m09:59:34.670643 [debug] [MainThread]: Postgres adapter: Rolling back transaction.
+[0m09:59:34.670875 [debug] [MainThread]: On debug: No close available on handle
+[0m09:59:34.671095 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m09:59:34.671446 [info ] [MainThread]: [31m1 check failed:[0m
+[0m09:59:34.671793 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  'utf-8' codec can't decode byte 0xe9 in position 103: invalid continuation byte
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m09:59:34.672654 [debug] [MainThread]: Command `dbt debug` failed at 09:59:34.672550 after 0.62 seconds
+[0m09:59:34.672910 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m09:59:34.673153 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CD7F8916E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CD7F5D3410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CD7F2968B0>]}
+[0m09:59:34.673447 [debug] [MainThread]: Flushing usage events
+[0m09:59:35.364744 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m10:13:51.184132 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DCCC640590>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DCCD004F50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DCCD66BD90>]}
+
+
+============================== 10:13:51.187753 | 523c0105-66c1-4e1e-8005-cb53c6698f1c ==============================
+[0m10:13:51.187753 [info ] [MainThread]: Running with dbt=1.10.13
+[0m10:13:51.188303 [debug] [MainThread]: running dbt with arguments {'profiles_dir': 'C:\\Users\\Samuel\\Documents\\Personnel\\Projets\\air-meteo-dbt', 'use_colors': 'True', 'printer_width': '80', 'no_print': 'None', 'write_json': 'True', 'warn_error': 'None', 'static_parser': 'True', 'partial_parse': 'True', 'indirect_selection': 'eager', 'send_anonymous_usage_stats': 'True', 'fail_fast': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_path': 'C:\\Users\\Samuel\\Documents\\Personnel\\Projets\\air-meteo-dbt\\logs', 'use_experimental_parser': 'False', 'version_check': 'True', 'quiet': 'False', 'introspect': 'True', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'log_format': 'default', 'invocation_command': 'dbt debug', 'cache_selected_only': 'False', 'target_path': 'None'}
+[0m10:13:51.204242 [info ] [MainThread]: dbt version: 1.10.13
+[0m10:13:51.204584 [info ] [MainThread]: python version: 3.13.2
+[0m10:13:51.204902 [info ] [MainThread]: python path: C:\Users\Samuel\env\Scripts\python.exe
+[0m10:13:51.205198 [info ] [MainThread]: os info: Windows-11-10.0.26100-SP0
+[0m10:13:51.250258 [info ] [MainThread]: Using profiles dir at C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt
+[0m10:13:51.250679 [info ] [MainThread]: Using profiles.yml file at C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt\profiles.yml
+[0m10:13:51.251029 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt\dbt_project.yml
+[0m10:13:51.251848 [info ] [MainThread]: adapter type: postgres
+[0m10:13:51.252127 [info ] [MainThread]: adapter version: 1.9.1
+[0m10:13:51.323553 [info ] [MainThread]: Configuration:
+[0m10:13:51.323984 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m10:13:51.324323 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m10:13:51.324635 [info ] [MainThread]: Required dependencies:
+[0m10:13:51.324900 [debug] [MainThread]: Executing "git --help"
+[0m10:13:51.350745 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--config-env=<name>=<envvar>] <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m10:13:51.351166 [debug] [MainThread]: STDERR: "b''"
+[0m10:13:51.351465 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m10:13:51.351791 [info ] [MainThread]: Connection:
+[0m10:13:51.352138 [info ] [MainThread]:   host: localhost
+[0m10:13:51.352512 [info ] [MainThread]:   port: 5432
+[0m10:13:51.352801 [info ] [MainThread]:   user: postgres
+[0m10:13:51.353044 [info ] [MainThread]:   database: air_meteo_db
+[0m10:13:51.353279 [info ] [MainThread]:   schema: public
+[0m10:13:51.353512 [info ] [MainThread]:   connect_timeout: 10
+[0m10:13:51.353793 [info ] [MainThread]:   role: None
+[0m10:13:51.354073 [info ] [MainThread]:   search_path: None
+[0m10:13:51.354304 [info ] [MainThread]:   keepalives_idle: 0
+[0m10:13:51.354532 [info ] [MainThread]:   sslmode: None
+[0m10:13:51.354765 [info ] [MainThread]:   sslcert: None
+[0m10:13:51.354995 [info ] [MainThread]:   sslkey: None
+[0m10:13:51.355222 [info ] [MainThread]:   sslrootcert: None
+[0m10:13:51.355447 [info ] [MainThread]:   application_name: dbt
+[0m10:13:51.355673 [info ] [MainThread]:   retries: 1
+[0m10:13:51.356089 [info ] [MainThread]: Registered adapter: postgres=1.9.1
+[0m10:13:51.581271 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m10:13:51.650515 [debug] [MainThread]: Using postgres connection "debug"
+[0m10:13:51.650813 [debug] [MainThread]: On debug: select 1 as id
+[0m10:13:51.651012 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m10:13:51.692487 [debug] [MainThread]: Postgres adapter: Error running SQL: select 1 as id
+[0m10:13:51.692864 [debug] [MainThread]: Postgres adapter: Rolling back transaction.
+[0m10:13:51.693140 [debug] [MainThread]: On debug: No close available on handle
+[0m10:13:51.693399 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m10:13:51.693769 [info ] [MainThread]: [31m1 check failed:[0m
+[0m10:13:51.694353 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  'utf-8' codec can't decode byte 0xe9 in position 103: invalid continuation byte
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m10:13:51.695137 [debug] [MainThread]: Command `dbt debug` failed at 10:13:51.695044 after 0.61 seconds
+[0m10:13:51.695384 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m10:13:51.695623 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DCCEC456E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DCCE987410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DCCD715BF0>]}
+[0m10:13:51.695910 [debug] [MainThread]: Flushing usage events
+[0m10:13:52.425626 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m10:29:17.813724 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000288635046E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028863CDD090>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002886433FED0>]}
+
+
+============================== 10:29:17.852705 | 50a61731-04ee-4797-b4a5-311a2232aa39 ==============================
+[0m10:29:17.852705 [info ] [MainThread]: Running with dbt=1.10.13
+[0m10:29:17.853439 [debug] [MainThread]: running dbt with arguments {'no_print': 'None', 'invocation_command': 'dbt debug', 'profiles_dir': 'C:\\Users\\Samuel\\Documents\\Personnel\\Projets\\air-meteo-dbt', 'printer_width': '80', 'write_json': 'True', 'warn_error': 'None', 'log_path': 'C:\\Users\\Samuel\\Documents\\Personnel\\Projets\\air-meteo-dbt\\logs', 'fail_fast': 'False', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True', 'partial_parse': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'indirect_selection': 'eager', 'version_check': 'True', 'use_experimental_parser': 'False', 'quiet': 'False', 'introspect': 'True', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'log_format': 'default', 'use_colors': 'True', 'cache_selected_only': 'False', 'target_path': 'None'}
+[0m10:29:17.877205 [info ] [MainThread]: dbt version: 1.10.13
+[0m10:29:17.878060 [info ] [MainThread]: python version: 3.13.2
+[0m10:29:17.878706 [info ] [MainThread]: python path: C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt\venv\Scripts\python.exe
+[0m10:29:17.879350 [info ] [MainThread]: os info: Windows-11-10.0.26100-SP0
+[0m10:29:18.170861 [info ] [MainThread]: Using profiles dir at C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt
+[0m10:29:18.171357 [info ] [MainThread]: Using profiles.yml file at C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt\profiles.yml
+[0m10:29:18.171701 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt\dbt_project.yml
+[0m10:29:18.172805 [info ] [MainThread]: adapter type: postgres
+[0m10:29:18.173157 [info ] [MainThread]: adapter version: 1.9.1
+[0m10:29:18.277442 [info ] [MainThread]: Configuration:
+[0m10:29:18.278080 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m10:29:18.278748 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m10:29:18.279179 [info ] [MainThread]: Required dependencies:
+[0m10:29:18.279569 [debug] [MainThread]: Executing "git --help"
+[0m10:29:18.333057 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--config-env=<name>=<envvar>] <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m10:29:18.333558 [debug] [MainThread]: STDERR: "b''"
+[0m10:29:18.333989 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m10:29:18.334373 [info ] [MainThread]: Connection:
+[0m10:29:18.334754 [info ] [MainThread]:   host: localhost
+[0m10:29:18.335108 [info ] [MainThread]:   port: 5432
+[0m10:29:18.335431 [info ] [MainThread]:   user: postgres
+[0m10:29:18.335766 [info ] [MainThread]:   database: air_meteo_db
+[0m10:29:18.336079 [info ] [MainThread]:   schema: public
+[0m10:29:18.336382 [info ] [MainThread]:   connect_timeout: 10
+[0m10:29:18.336678 [info ] [MainThread]:   role: None
+[0m10:29:18.337001 [info ] [MainThread]:   search_path: None
+[0m10:29:18.337301 [info ] [MainThread]:   keepalives_idle: 0
+[0m10:29:18.337597 [info ] [MainThread]:   sslmode: None
+[0m10:29:18.337883 [info ] [MainThread]:   sslcert: None
+[0m10:29:18.338203 [info ] [MainThread]:   sslkey: None
+[0m10:29:18.338556 [info ] [MainThread]:   sslrootcert: None
+[0m10:29:18.338951 [info ] [MainThread]:   application_name: dbt
+[0m10:29:18.339323 [info ] [MainThread]:   retries: 1
+[0m10:29:18.339875 [info ] [MainThread]: Registered adapter: postgres=1.9.1
+[0m10:29:18.734553 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m10:29:22.387915 [debug] [MainThread]: Using postgres connection "debug"
+[0m10:29:22.388364 [debug] [MainThread]: On debug: select 1 as id
+[0m10:29:22.388659 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m10:29:24.159831 [debug] [MainThread]: Postgres adapter: Error running SQL: select 1 as id
+[0m10:29:24.160373 [debug] [MainThread]: Postgres adapter: Rolling back transaction.
+[0m10:29:24.160752 [debug] [MainThread]: On debug: No close available on handle
+[0m10:29:24.161146 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m10:29:24.161641 [info ] [MainThread]: [31m1 check failed:[0m
+[0m10:29:24.162041 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  'utf-8' codec can't decode byte 0xe9 in position 103: invalid continuation byte
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m10:29:24.163406 [debug] [MainThread]: Command `dbt debug` failed at 10:29:24.163264 after 6.53 seconds
+[0m10:29:24.163796 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m10:29:24.164224 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028865615A70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002886560B410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002886541A360>]}
+[0m10:29:24.164728 [debug] [MainThread]: Flushing usage events
+[0m10:29:24.999937 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m10:39:18.316552 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A42FE746E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A43064D090>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A430CAFED0>]}
+
+
+============================== 10:39:18.320842 | 7e6cba3b-529f-42d7-8398-d277fa345d19 ==============================
+[0m10:39:18.320842 [info ] [MainThread]: Running with dbt=1.10.13
+[0m10:39:18.321520 [debug] [MainThread]: running dbt with arguments {'target_path': 'None', 'log_format': 'default', 'invocation_command': 'dbt debug', 'cache_selected_only': 'False', 'profiles_dir': 'C:\\Users\\Samuel\\Documents\\Personnel\\Projets\\air-meteo-dbt', 'warn_error': 'None', 'static_parser': 'True', 'partial_parse': 'True', 'indirect_selection': 'eager', 'send_anonymous_usage_stats': 'True', 'log_path': 'C:\\Users\\Samuel\\Documents\\Personnel\\Projets\\air-meteo-dbt\\logs', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'fail_fast': 'False', 'use_experimental_parser': 'False', 'version_check': 'True', 'introspect': 'True', 'quiet': 'False', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'no_print': 'None', 'use_colors': 'True', 'printer_width': '80', 'write_json': 'True'}
+[0m10:39:18.337343 [info ] [MainThread]: dbt version: 1.10.13
+[0m10:39:18.337880 [info ] [MainThread]: python version: 3.13.2
+[0m10:39:18.338320 [info ] [MainThread]: python path: C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt\venv\Scripts\python.exe
+[0m10:39:18.338708 [info ] [MainThread]: os info: Windows-11-10.0.26100-SP0
+[0m10:39:18.387228 [info ] [MainThread]: Using profiles dir at C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt
+[0m10:39:18.387751 [info ] [MainThread]: Using profiles.yml file at C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt\profiles.yml
+[0m10:39:18.388171 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt\dbt_project.yml
+[0m10:39:18.388977 [info ] [MainThread]: adapter type: postgres
+[0m10:39:18.389330 [info ] [MainThread]: adapter version: 1.9.1
+[0m10:39:18.477601 [info ] [MainThread]: Configuration:
+[0m10:39:18.478127 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m10:39:18.478560 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m10:39:18.478979 [info ] [MainThread]: Required dependencies:
+[0m10:39:18.479364 [debug] [MainThread]: Executing "git --help"
+[0m10:39:18.511073 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--config-env=<name>=<envvar>] <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m10:39:18.511521 [debug] [MainThread]: STDERR: "b''"
+[0m10:39:18.511879 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m10:39:18.512294 [info ] [MainThread]: Connection:
+[0m10:39:18.512847 [info ] [MainThread]:   host: localhost
+[0m10:39:18.513311 [info ] [MainThread]:   port: 5432
+[0m10:39:18.513664 [info ] [MainThread]:   user: postgres
+[0m10:39:18.513982 [info ] [MainThread]:   database: air_meteo_db
+[0m10:39:18.514330 [info ] [MainThread]:   schema: public
+[0m10:39:18.514694 [info ] [MainThread]:   connect_timeout: 10
+[0m10:39:18.515009 [info ] [MainThread]:   role: None
+[0m10:39:18.515325 [info ] [MainThread]:   search_path: None
+[0m10:39:18.515659 [info ] [MainThread]:   keepalives_idle: 0
+[0m10:39:18.515946 [info ] [MainThread]:   sslmode: None
+[0m10:39:18.516230 [info ] [MainThread]:   sslcert: None
+[0m10:39:18.516519 [info ] [MainThread]:   sslkey: None
+[0m10:39:18.516801 [info ] [MainThread]:   sslrootcert: None
+[0m10:39:18.517084 [info ] [MainThread]:   application_name: dbt
+[0m10:39:18.517364 [info ] [MainThread]:   retries: 1
+[0m10:39:18.517869 [info ] [MainThread]: Registered adapter: postgres=1.9.1
+[0m10:39:18.818968 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m10:39:18.897623 [debug] [MainThread]: Using postgres connection "debug"
+[0m10:39:18.897991 [debug] [MainThread]: On debug: select 1 as id
+[0m10:39:18.898243 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m10:39:18.959033 [debug] [MainThread]: Postgres adapter: Error running SQL: select 1 as id
+[0m10:39:18.959445 [debug] [MainThread]: Postgres adapter: Rolling back transaction.
+[0m10:39:18.959731 [debug] [MainThread]: On debug: No close available on handle
+[0m10:39:18.959999 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m10:39:18.960391 [info ] [MainThread]: [31m1 check failed:[0m
+[0m10:39:18.960876 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  'utf-8' codec can't decode byte 0xe9 in position 103: invalid continuation byte
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m10:39:18.961883 [debug] [MainThread]: Command `dbt debug` failed at 10:39:18.961770 after 0.76 seconds
+[0m10:39:18.962209 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m10:39:18.962537 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A432075A70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A43206B410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A431E8A360>]}
+[0m10:39:18.962910 [debug] [MainThread]: Flushing usage events
+[0m10:39:19.694531 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m10:42:22.505498 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002788F2046E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002788F9DD090>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002789003FED0>]}
+
+
+============================== 10:42:22.509635 | 950d2bcd-858d-42c5-bd85-a2cffa0b2fab ==============================
+[0m10:42:22.509635 [info ] [MainThread]: Running with dbt=1.10.13
+[0m10:42:22.510218 [debug] [MainThread]: running dbt with arguments {'write_json': 'True', 'invocation_command': 'dbt clean', 'profiles_dir': 'C:\\Users\\Samuel\\Documents\\Personnel\\Projets\\air-meteo-dbt', 'cache_selected_only': 'False', 'no_print': 'None', 'warn_error': 'None', 'indirect_selection': 'eager', 'fail_fast': 'False', 'log_path': 'C:\\Users\\Samuel\\Documents\\Personnel\\Projets\\air-meteo-dbt\\logs', 'send_anonymous_usage_stats': 'True', 'partial_parse': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'version_check': 'True', 'use_experimental_parser': 'False', 'introspect': 'True', 'quiet': 'False', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'log_format': 'default', 'use_colors': 'True', 'printer_width': '80', 'target_path': 'None'}
+[0m10:42:22.653569 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '950d2bcd-858d-42c5-bd85-a2cffa0b2fab', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002788F37ED70>]}
+[0m10:42:22.670726 [warn ] [MainThread]: [[33mWARNING[0m]: Deprecated functionality
+        The default package install path has changed from `dbt_modules` to
+`dbt_packages`.         Please update `clean-targets` in `dbt_project.yml` and
+check `.gitignore` as well.         Or, set `packages-install-path: dbt_modules`
+if you'd like to keep the current value.
+[0m10:42:22.671322 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'deprecation', 'label': '950d2bcd-858d-42c5-bd85-a2cffa0b2fab', 'property_': 'warn', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002788FEDEBE0>]}
+[0m10:42:22.673254 [warn ] [MainThread]: [[33mWARNING[0m][DeprecationsSummary]: Deprecated functionality
+Summary of encountered deprecations:
+- PackageInstallPathDeprecation: 1 occurrence
+To see all deprecation instances instead of just the first occurrence of each,
+run command again with the `--show-all-deprecations` flag. You may also need to
+run with `--no-partial-parse` as some deprecations are only encountered during
+parsing.
+[0m10:42:22.674081 [debug] [MainThread]: Command `dbt clean` succeeded at 10:42:22.673974 after 0.29 seconds
+[0m10:42:22.674390 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002788FEEFD50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002788FEEFC50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002788EF475C0>]}
+[0m10:42:22.674677 [debug] [MainThread]: Flushing usage events
+[0m10:42:23.441810 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m10:42:30.173536 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FAE00B46E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FAE088D090>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FAE0EEFED0>]}
+
+
+============================== 10:42:30.177551 | 4bbd4d11-6a36-4134-a5a2-5bd4a0e0348f ==============================
+[0m10:42:30.177551 [info ] [MainThread]: Running with dbt=1.10.13
+[0m10:42:30.178203 [debug] [MainThread]: running dbt with arguments {'use_colors': 'True', 'write_json': 'True', 'printer_width': '80', 'no_print': 'None', 'log_format': 'default', 'warn_error': 'None', 'log_path': 'C:\\Users\\Samuel\\Documents\\Personnel\\Projets\\air-meteo-dbt\\logs', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'indirect_selection': 'eager', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'version_check': 'True', 'use_experimental_parser': 'False', 'introspect': 'True', 'quiet': 'False', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'profiles_dir': 'C:\\Users\\Samuel\\Documents\\Personnel\\Projets\\air-meteo-dbt', 'invocation_command': 'dbt debug', 'cache_selected_only': 'False', 'target_path': 'None'}
+[0m10:42:30.193395 [info ] [MainThread]: dbt version: 1.10.13
+[0m10:42:30.193859 [info ] [MainThread]: python version: 3.13.2
+[0m10:42:30.194284 [info ] [MainThread]: python path: C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt\venv\Scripts\python.exe
+[0m10:42:30.194673 [info ] [MainThread]: os info: Windows-11-10.0.26100-SP0
+[0m10:42:30.241190 [info ] [MainThread]: Using profiles dir at C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt
+[0m10:42:30.241811 [info ] [MainThread]: Using profiles.yml file at C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt\profiles.yml
+[0m10:42:30.242243 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt\dbt_project.yml
+[0m10:42:30.242986 [info ] [MainThread]: adapter type: postgres
+[0m10:42:30.243312 [info ] [MainThread]: adapter version: 1.9.1
+[0m10:42:30.332674 [info ] [MainThread]: Configuration:
+[0m10:42:30.333271 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m10:42:30.333796 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m10:42:30.334251 [info ] [MainThread]: Required dependencies:
+[0m10:42:30.334698 [debug] [MainThread]: Executing "git --help"
+[0m10:42:30.367177 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--config-env=<name>=<envvar>] <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m10:42:30.367622 [debug] [MainThread]: STDERR: "b''"
+[0m10:42:30.367980 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m10:42:30.368349 [info ] [MainThread]: Connection:
+[0m10:42:30.368766 [info ] [MainThread]:   host: localhost
+[0m10:42:30.369189 [info ] [MainThread]:   port: 5432
+[0m10:42:30.369611 [info ] [MainThread]:   user: postgres
+[0m10:42:30.370014 [info ] [MainThread]:   database: air_meteo_db
+[0m10:42:30.370362 [info ] [MainThread]:   schema: public
+[0m10:42:30.370698 [info ] [MainThread]:   connect_timeout: 10
+[0m10:42:30.371046 [info ] [MainThread]:   role: None
+[0m10:42:30.371371 [info ] [MainThread]:   search_path: None
+[0m10:42:30.371671 [info ] [MainThread]:   keepalives_idle: 0
+[0m10:42:30.371963 [info ] [MainThread]:   sslmode: None
+[0m10:42:30.372255 [info ] [MainThread]:   sslcert: None
+[0m10:42:30.372547 [info ] [MainThread]:   sslkey: None
+[0m10:42:30.372837 [info ] [MainThread]:   sslrootcert: None
+[0m10:42:30.373121 [info ] [MainThread]:   application_name: dbt
+[0m10:42:30.373465 [info ] [MainThread]:   retries: 1
+[0m10:42:30.374083 [info ] [MainThread]: Registered adapter: postgres=1.9.1
+[0m10:42:30.670701 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m10:42:30.749523 [debug] [MainThread]: Using postgres connection "debug"
+[0m10:42:30.749893 [debug] [MainThread]: On debug: select 1 as id
+[0m10:42:30.750147 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m10:42:30.800122 [debug] [MainThread]: Postgres adapter: Error running SQL: select 1 as id
+[0m10:42:30.800589 [debug] [MainThread]: Postgres adapter: Rolling back transaction.
+[0m10:42:30.800882 [debug] [MainThread]: On debug: No close available on handle
+[0m10:42:30.801151 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m10:42:30.801521 [info ] [MainThread]: [31m1 check failed:[0m
+[0m10:42:30.801852 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  'utf-8' codec can't decode byte 0xe9 in position 103: invalid continuation byte
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m10:42:30.802718 [debug] [MainThread]: Command `dbt debug` failed at 10:42:30.802608 after 0.74 seconds
+[0m10:42:30.803003 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m10:42:30.803292 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FAE22B5A70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FAE22AB410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FAE20CA360>]}
+[0m10:42:30.803636 [debug] [MainThread]: Flushing usage events
+[0m10:42:31.517889 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m10:49:44.484400 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023D352F46E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023D35ACD090>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023D3612FED0>]}
+
+
+============================== 10:49:44.488637 | 13362027-22eb-4383-826c-7eb5843d4aec ==============================
+[0m10:49:44.488637 [info ] [MainThread]: Running with dbt=1.10.13
+[0m10:49:44.489245 [debug] [MainThread]: running dbt with arguments {'invocation_command': 'dbt debug --log-level debug', 'cache_selected_only': 'False', 'profiles_dir': 'C:\\Users\\Samuel\\Documents\\Personnel\\Projets\\air-meteo-dbt', 'no_print': 'None', 'write_json': 'True', 'warn_error': 'None', 'static_parser': 'True', 'fail_fast': 'False', 'indirect_selection': 'eager', 'send_anonymous_usage_stats': 'True', 'log_path': 'C:\\Users\\Samuel\\Documents\\Personnel\\Projets\\air-meteo-dbt\\logs', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'partial_parse': 'True', 'version_check': 'True', 'use_experimental_parser': 'False', 'quiet': 'False', 'introspect': 'True', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'log_format': 'default', 'use_colors': 'True', 'printer_width': '80', 'target_path': 'None'}
+[0m10:49:44.504561 [info ] [MainThread]: dbt version: 1.10.13
+[0m10:49:44.504990 [info ] [MainThread]: python version: 3.13.2
+[0m10:49:44.505392 [info ] [MainThread]: python path: C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt\venv\Scripts\python.exe
+[0m10:49:44.505782 [info ] [MainThread]: os info: Windows-11-10.0.26100-SP0
+[0m10:49:44.553276 [info ] [MainThread]: Using profiles dir at C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt
+[0m10:49:44.553769 [info ] [MainThread]: Using profiles.yml file at C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt\profiles.yml
+[0m10:49:44.554430 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt\dbt_project.yml
+[0m10:49:44.555312 [info ] [MainThread]: adapter type: postgres
+[0m10:49:44.555652 [info ] [MainThread]: adapter version: 1.9.1
+[0m10:49:44.645008 [info ] [MainThread]: Configuration:
+[0m10:49:44.645545 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m10:49:44.645928 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m10:49:44.646309 [info ] [MainThread]: Required dependencies:
+[0m10:49:44.646705 [debug] [MainThread]: Executing "git --help"
+[0m10:49:44.678769 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--config-env=<name>=<envvar>] <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m10:49:44.679359 [debug] [MainThread]: STDERR: "b''"
+[0m10:49:44.679860 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m10:49:44.680247 [info ] [MainThread]: Connection:
+[0m10:49:44.680586 [info ] [MainThread]:   host: localhost
+[0m10:49:44.680888 [info ] [MainThread]:   port: 5432
+[0m10:49:44.681209 [info ] [MainThread]:   user: postgres
+[0m10:49:44.681531 [info ] [MainThread]:   database: air_meteo_db
+[0m10:49:44.681837 [info ] [MainThread]:   schema: public
+[0m10:49:44.682137 [info ] [MainThread]:   connect_timeout: 10
+[0m10:49:44.682436 [info ] [MainThread]:   role: None
+[0m10:49:44.682824 [info ] [MainThread]:   search_path: None
+[0m10:49:44.683213 [info ] [MainThread]:   keepalives_idle: 0
+[0m10:49:44.683519 [info ] [MainThread]:   sslmode: None
+[0m10:49:44.683811 [info ] [MainThread]:   sslcert: None
+[0m10:49:44.684100 [info ] [MainThread]:   sslkey: None
+[0m10:49:44.684386 [info ] [MainThread]:   sslrootcert: None
+[0m10:49:44.684717 [info ] [MainThread]:   application_name: dbt
+[0m10:49:44.685143 [info ] [MainThread]:   retries: 1
+[0m10:49:44.685804 [info ] [MainThread]: Registered adapter: postgres=1.9.1
+[0m10:49:44.976582 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m10:49:45.054925 [debug] [MainThread]: Using postgres connection "debug"
+[0m10:49:45.055461 [debug] [MainThread]: On debug: select 1 as id
+[0m10:49:45.055916 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m10:49:45.110168 [debug] [MainThread]: Postgres adapter: Error running SQL: select 1 as id
+[0m10:49:45.110689 [debug] [MainThread]: Postgres adapter: Rolling back transaction.
+[0m10:49:45.111133 [debug] [MainThread]: On debug: No close available on handle
+[0m10:49:45.111581 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m10:49:45.111959 [info ] [MainThread]: [31m1 check failed:[0m
+[0m10:49:45.112319 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  'utf-8' codec can't decode byte 0xe9 in position 103: invalid continuation byte
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m10:49:45.113222 [debug] [MainThread]: Command `dbt debug` failed at 10:49:45.113110 after 0.74 seconds
+[0m10:49:45.113623 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m10:49:45.114063 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023D37459A70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023D3744B410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023D3720A360>]}
+[0m10:49:45.114540 [debug] [MainThread]: Flushing usage events
+[0m10:49:45.859106 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m11:08:23.539329 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024C902946E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024C90A6D090>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024C910CFED0>]}
+
+
+============================== 11:08:23.543888 | b93ea64e-9943-4cfa-a868-283a49db5ae1 ==============================
+[0m11:08:23.543888 [info ] [MainThread]: Running with dbt=1.10.13
+[0m11:08:23.544591 [debug] [MainThread]: running dbt with arguments {'target_path': 'None', 'log_format': 'default', 'printer_width': '80', 'no_print': 'None', 'invocation_command': 'dbt debug', 'warn_error': 'None', 'static_parser': 'True', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'indirect_selection': 'eager', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_path': 'C:\\Users\\Samuel\\Documents\\Personnel\\Projets\\air-meteo-dbt\\logs', 'use_experimental_parser': 'False', 'version_check': 'True', 'quiet': 'False', 'introspect': 'True', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'profiles_dir': 'C:\\Users\\Samuel\\Documents\\Personnel\\Projets\\air-meteo-dbt', 'use_colors': 'True', 'cache_selected_only': 'False', 'write_json': 'True'}
+[0m11:08:23.562495 [info ] [MainThread]: dbt version: 1.10.13
+[0m11:08:23.563027 [info ] [MainThread]: python version: 3.13.2
+[0m11:08:23.563462 [info ] [MainThread]: python path: C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt\venv\Scripts\python.exe
+[0m11:08:23.563841 [info ] [MainThread]: os info: Windows-11-10.0.26100-SP0
+[0m11:08:23.617992 [info ] [MainThread]: Using profiles dir at C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt
+[0m11:08:23.618563 [info ] [MainThread]: Using profiles.yml file at C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt\profiles.yml
+[0m11:08:23.618950 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt\dbt_project.yml
+[0m11:08:23.619940 [info ] [MainThread]: adapter type: postgres
+[0m11:08:23.620302 [info ] [MainThread]: adapter version: 1.9.1
+[0m11:08:23.712486 [info ] [MainThread]: Configuration:
+[0m11:08:23.713088 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m11:08:23.713664 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m11:08:23.713987 [info ] [MainThread]: Required dependencies:
+[0m11:08:23.714316 [debug] [MainThread]: Executing "git --help"
+[0m11:08:23.751585 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--config-env=<name>=<envvar>] <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m11:08:23.752050 [debug] [MainThread]: STDERR: "b''"
+[0m11:08:23.752411 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m11:08:23.752795 [info ] [MainThread]: Connection:
+[0m11:08:23.753205 [info ] [MainThread]:   host: localhost
+[0m11:08:23.753569 [info ] [MainThread]:   port: 5432
+[0m11:08:23.753984 [info ] [MainThread]:   user: postgres
+[0m11:08:23.754415 [info ] [MainThread]:   database: air_meteo_db
+[0m11:08:23.754798 [info ] [MainThread]:   schema: public
+[0m11:08:23.755208 [info ] [MainThread]:   connect_timeout: 10
+[0m11:08:23.755640 [info ] [MainThread]:   role: None
+[0m11:08:23.756030 [info ] [MainThread]:   search_path: None
+[0m11:08:23.756421 [info ] [MainThread]:   keepalives_idle: 0
+[0m11:08:23.756794 [info ] [MainThread]:   sslmode: None
+[0m11:08:23.757136 [info ] [MainThread]:   sslcert: None
+[0m11:08:23.757443 [info ] [MainThread]:   sslkey: None
+[0m11:08:23.757738 [info ] [MainThread]:   sslrootcert: None
+[0m11:08:23.758030 [info ] [MainThread]:   application_name: dbt
+[0m11:08:23.758355 [info ] [MainThread]:   retries: 1
+[0m11:08:23.758942 [info ] [MainThread]: Registered adapter: postgres=1.9.1
+[0m11:08:24.089883 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m11:08:24.182811 [debug] [MainThread]: Using postgres connection "debug"
+[0m11:08:24.183191 [debug] [MainThread]: On debug: select 1 as id
+[0m11:08:24.183441 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m11:08:24.234883 [debug] [MainThread]: Postgres adapter: Error running SQL: select 1 as id
+[0m11:08:24.235308 [debug] [MainThread]: Postgres adapter: Rolling back transaction.
+[0m11:08:24.235595 [debug] [MainThread]: On debug: No close available on handle
+[0m11:08:24.235860 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m11:08:24.236247 [info ] [MainThread]: [31m1 check failed:[0m
+[0m11:08:24.236671 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  'utf-8' codec can't decode byte 0xe9 in position 103: invalid continuation byte
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m11:08:24.237676 [debug] [MainThread]: Command `dbt debug` failed at 11:08:24.237563 after 0.83 seconds
+[0m11:08:24.237997 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m11:08:24.238329 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024C92445A70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024C9243B410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024C921AA360>]}
+[0m11:08:24.238711 [debug] [MainThread]: Flushing usage events
+[0m11:08:24.956790 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m11:10:36.488495 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000130F39446E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000130F411D090>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000130F477FED0>]}
+
+
+============================== 11:10:36.492953 | 4d7581d6-a1a7-451f-be7f-4a93fc7b6db0 ==============================
+[0m11:10:36.492953 [info ] [MainThread]: Running with dbt=1.10.13
+[0m11:10:36.493590 [debug] [MainThread]: running dbt with arguments {'no_print': 'None', 'cache_selected_only': 'False', 'write_json': 'True', 'log_format': 'default', 'invocation_command': 'dbt clean', 'warn_error': 'None', 'log_path': 'C:\\Users\\Samuel\\Documents\\Personnel\\Projets\\air-meteo-dbt\\logs', 'fail_fast': 'False', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True', 'indirect_selection': 'eager', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'partial_parse': 'True', 'use_experimental_parser': 'False', 'version_check': 'True', 'introspect': 'True', 'quiet': 'False', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'profiles_dir': 'C:\\Users\\Samuel\\Documents\\Personnel\\Projets\\air-meteo-dbt', 'use_colors': 'True', 'printer_width': '80', 'target_path': 'None'}
+[0m11:10:36.616285 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '4d7581d6-a1a7-451f-be7f-4a93fc7b6db0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000130F3ABED70>]}
+[0m11:10:36.634135 [warn ] [MainThread]: [[33mWARNING[0m]: Deprecated functionality
+        The default package install path has changed from `dbt_modules` to
+`dbt_packages`.         Please update `clean-targets` in `dbt_project.yml` and
+check `.gitignore` as well.         Or, set `packages-install-path: dbt_modules`
+if you'd like to keep the current value.
+[0m11:10:36.634753 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'deprecation', 'label': '4d7581d6-a1a7-451f-be7f-4a93fc7b6db0', 'property_': 'warn', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000130F461EBE0>]}
+[0m11:10:36.636752 [warn ] [MainThread]: [[33mWARNING[0m][DeprecationsSummary]: Deprecated functionality
+Summary of encountered deprecations:
+- PackageInstallPathDeprecation: 1 occurrence
+To see all deprecation instances instead of just the first occurrence of each,
+run command again with the `--show-all-deprecations` flag. You may also need to
+run with `--no-partial-parse` as some deprecations are only encountered during
+parsing.
+[0m11:10:36.637636 [debug] [MainThread]: Command `dbt clean` succeeded at 11:10:36.637530 after 0.26 seconds
+[0m11:10:36.637939 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000130F462FD50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000130F462FC50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000130F36875C0>]}
+[0m11:10:36.638244 [debug] [MainThread]: Flushing usage events
+[0m11:10:37.401451 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m11:10:45.759671 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000275EF8C46E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000275F009D090>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000275F06FFED0>]}
+
+
+============================== 11:10:45.764021 | e3888032-8fc0-43b1-b5e7-5b6b9c7be366 ==============================
+[0m11:10:45.764021 [info ] [MainThread]: Running with dbt=1.10.13
+[0m11:10:45.764675 [debug] [MainThread]: running dbt with arguments {'cache_selected_only': 'False', 'log_format': 'default', 'use_colors': 'True', 'no_print': 'None', 'write_json': 'True', 'warn_error': 'None', 'log_path': 'C:\\Users\\Samuel\\Documents\\Personnel\\Projets\\air-meteo-dbt\\logs', 'fail_fast': 'False', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True', 'indirect_selection': 'eager', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'partial_parse': 'True', 'use_experimental_parser': 'False', 'version_check': 'True', 'quiet': 'False', 'introspect': 'True', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'profiles_dir': 'C:\\Users\\Samuel\\Documents\\Personnel\\Projets\\air-meteo-dbt', 'invocation_command': 'dbt debug --log-level debug', 'printer_width': '80', 'target_path': 'None'}
+[0m11:10:45.780335 [info ] [MainThread]: dbt version: 1.10.13
+[0m11:10:45.780783 [info ] [MainThread]: python version: 3.13.2
+[0m11:10:45.781173 [info ] [MainThread]: python path: C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt\venv\Scripts\python.exe
+[0m11:10:45.781540 [info ] [MainThread]: os info: Windows-11-10.0.26100-SP0
+[0m11:10:45.829269 [info ] [MainThread]: Using profiles dir at C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt
+[0m11:10:45.829747 [info ] [MainThread]: Using profiles.yml file at C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt\profiles.yml
+[0m11:10:45.830152 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt\dbt_project.yml
+[0m11:10:45.830984 [info ] [MainThread]: adapter type: postgres
+[0m11:10:45.831329 [info ] [MainThread]: adapter version: 1.9.1
+[0m11:10:45.919597 [info ] [MainThread]: Configuration:
+[0m11:10:45.920128 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m11:10:45.920573 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m11:10:45.920962 [info ] [MainThread]: Required dependencies:
+[0m11:10:45.921290 [debug] [MainThread]: Executing "git --help"
+[0m11:10:45.953562 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--config-env=<name>=<envvar>] <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m11:10:45.954185 [debug] [MainThread]: STDERR: "b''"
+[0m11:10:45.954667 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m11:10:45.955027 [info ] [MainThread]: Connection:
+[0m11:10:45.955368 [info ] [MainThread]:   host: localhost
+[0m11:10:45.955673 [info ] [MainThread]:   port: 5432
+[0m11:10:45.955967 [info ] [MainThread]:   user: postgres
+[0m11:10:45.956256 [info ] [MainThread]:   database: air_meteo_db
+[0m11:10:45.956555 [info ] [MainThread]:   schema: public
+[0m11:10:45.956844 [info ] [MainThread]:   connect_timeout: 10
+[0m11:10:45.957213 [info ] [MainThread]:   role: None
+[0m11:10:45.957564 [info ] [MainThread]:   search_path: None
+[0m11:10:45.957860 [info ] [MainThread]:   keepalives_idle: 0
+[0m11:10:45.958146 [info ] [MainThread]:   sslmode: None
+[0m11:10:45.958470 [info ] [MainThread]:   sslcert: None
+[0m11:10:45.958884 [info ] [MainThread]:   sslkey: None
+[0m11:10:45.959291 [info ] [MainThread]:   sslrootcert: None
+[0m11:10:45.959640 [info ] [MainThread]:   application_name: dbt
+[0m11:10:45.959943 [info ] [MainThread]:   retries: 1
+[0m11:10:45.960464 [info ] [MainThread]: Registered adapter: postgres=1.9.1
+[0m11:10:46.246288 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m11:10:46.324283 [debug] [MainThread]: Using postgres connection "debug"
+[0m11:10:46.324893 [debug] [MainThread]: On debug: select 1 as id
+[0m11:10:46.325344 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m11:10:46.373747 [debug] [MainThread]: Postgres adapter: Error running SQL: select 1 as id
+[0m11:10:46.374269 [debug] [MainThread]: Postgres adapter: Rolling back transaction.
+[0m11:10:46.374718 [debug] [MainThread]: On debug: No close available on handle
+[0m11:10:46.375140 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m11:10:46.375558 [info ] [MainThread]: [31m1 check failed:[0m
+[0m11:10:46.375968 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  'utf-8' codec can't decode byte 0xe9 in position 103: invalid continuation byte
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m11:10:46.376847 [debug] [MainThread]: Command `dbt debug` failed at 11:10:46.376737 after 0.72 seconds
+[0m11:10:46.377273 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m11:10:46.377687 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000275F19D5A70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000275F19CB410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000275F17EA360>]}
+[0m11:10:46.378130 [debug] [MainThread]: Flushing usage events
+[0m11:10:47.100223 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m11:14:57.079054 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025CE45946E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025CE4D6D090>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025CE53CFED0>]}
+
+
+============================== 11:14:57.083206 | 4ca8609f-aab2-4a26-ad5b-15b720c29c9a ==============================
+[0m11:14:57.083206 [info ] [MainThread]: Running with dbt=1.10.13
+[0m11:14:57.083855 [debug] [MainThread]: running dbt with arguments {'cache_selected_only': 'False', 'profiles_dir': 'C:\\Users\\Samuel\\Documents\\Personnel\\Projets\\air-meteo-dbt', 'invocation_command': 'dbt clean', 'log_format': 'default', 'write_json': 'True', 'warn_error': 'None', 'indirect_selection': 'eager', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_path': 'C:\\Users\\Samuel\\Documents\\Personnel\\Projets\\air-meteo-dbt\\logs', 'use_experimental_parser': 'False', 'version_check': 'True', 'introspect': 'True', 'quiet': 'False', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'no_print': 'None', 'use_colors': 'True', 'printer_width': '80', 'target_path': 'None'}
+[0m11:14:57.194748 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '4ca8609f-aab2-4a26-ad5b-15b720c29c9a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025CE4712D70>]}
+[0m11:14:57.211474 [warn ] [MainThread]: [[33mWARNING[0m]: Deprecated functionality
+        The default package install path has changed from `dbt_modules` to
+`dbt_packages`.         Please update `clean-targets` in `dbt_project.yml` and
+check `.gitignore` as well.         Or, set `packages-install-path: dbt_modules`
+if you'd like to keep the current value.
+[0m11:14:57.212046 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'deprecation', 'label': '4ca8609f-aab2-4a26-ad5b-15b720c29c9a', 'property_': 'warn', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025CE526EBE0>]}
+[0m11:14:57.213936 [warn ] [MainThread]: [[33mWARNING[0m][DeprecationsSummary]: Deprecated functionality
+Summary of encountered deprecations:
+- PackageInstallPathDeprecation: 1 occurrence
+To see all deprecation instances instead of just the first occurrence of each,
+run command again with the `--show-all-deprecations` flag. You may also need to
+run with `--no-partial-parse` as some deprecations are only encountered during
+parsing.
+[0m11:14:57.214782 [debug] [MainThread]: Command `dbt clean` succeeded at 11:14:57.214675 after 0.25 seconds
+[0m11:14:57.215082 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025CE527FD50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025CE527FC50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025CE42D75C0>]}
+[0m11:14:57.215394 [debug] [MainThread]: Flushing usage events
+[0m11:14:57.974079 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m11:15:04.724186 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002816EEF46E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002816F6CD090>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002816FD2FED0>]}
+
+
+============================== 11:15:04.728380 | f83e0a4f-71dc-43b0-926d-32e4d0f9ebeb ==============================
+[0m11:15:04.728380 [info ] [MainThread]: Running with dbt=1.10.13
+[0m11:15:04.729022 [debug] [MainThread]: running dbt with arguments {'cache_selected_only': 'False', 'profiles_dir': 'C:\\Users\\Samuel\\Documents\\Personnel\\Projets\\air-meteo-dbt', 'invocation_command': 'dbt debug', 'write_json': 'True', 'no_print': 'None', 'warn_error': 'None', 'indirect_selection': 'eager', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'log_path': 'C:\\Users\\Samuel\\Documents\\Personnel\\Projets\\air-meteo-dbt\\logs', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'use_experimental_parser': 'False', 'version_check': 'True', 'introspect': 'True', 'quiet': 'False', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'log_format': 'default', 'use_colors': 'True', 'printer_width': '80', 'target_path': 'None'}
+[0m11:15:04.744356 [info ] [MainThread]: dbt version: 1.10.13
+[0m11:15:04.744823 [info ] [MainThread]: python version: 3.13.2
+[0m11:15:04.745192 [info ] [MainThread]: python path: C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt\venv\Scripts\python.exe
+[0m11:15:04.745581 [info ] [MainThread]: os info: Windows-11-10.0.26100-SP0
+[0m11:15:04.792938 [info ] [MainThread]: Using profiles dir at C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt
+[0m11:15:04.793428 [info ] [MainThread]: Using profiles.yml file at C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt\profiles.yml
+[0m11:15:04.793895 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\Samuel\Documents\Personnel\Projets\air-meteo-dbt\dbt_project.yml
+[0m11:15:04.794801 [info ] [MainThread]: adapter type: postgres
+[0m11:15:04.795151 [info ] [MainThread]: adapter version: 1.9.1
+[0m11:15:04.884519 [info ] [MainThread]: Configuration:
+[0m11:15:04.885067 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m11:15:04.885553 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m11:15:04.885934 [info ] [MainThread]: Required dependencies:
+[0m11:15:04.886279 [debug] [MainThread]: Executing "git --help"
+[0m11:15:04.917852 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--config-env=<name>=<envvar>] <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m11:15:04.918446 [debug] [MainThread]: STDERR: "b''"
+[0m11:15:04.919038 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m11:15:04.919505 [info ] [MainThread]: Connection:
+[0m11:15:04.919929 [info ] [MainThread]:   host: localhost
+[0m11:15:04.920369 [info ] [MainThread]:   port: 5432
+[0m11:15:04.920693 [info ] [MainThread]:   user: postgres
+[0m11:15:04.920995 [info ] [MainThread]:   database: air_meteo_db
+[0m11:15:04.921296 [info ] [MainThread]:   schema: public
+[0m11:15:04.921618 [info ] [MainThread]:   connect_timeout: 10
+[0m11:15:04.921942 [info ] [MainThread]:   role: None
+[0m11:15:04.922246 [info ] [MainThread]:   search_path: None
+[0m11:15:04.922544 [info ] [MainThread]:   keepalives_idle: 0
+[0m11:15:04.922870 [info ] [MainThread]:   sslmode: None
+[0m11:15:04.923165 [info ] [MainThread]:   sslcert: None
+[0m11:15:04.923456 [info ] [MainThread]:   sslkey: None
+[0m11:15:04.923746 [info ] [MainThread]:   sslrootcert: None
+[0m11:15:04.924034 [info ] [MainThread]:   application_name: dbt
+[0m11:15:04.924388 [info ] [MainThread]:   retries: 1
+[0m11:15:04.925080 [info ] [MainThread]: Registered adapter: postgres=1.9.1
+[0m11:15:05.219122 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m11:15:05.298843 [debug] [MainThread]: Using postgres connection "debug"
+[0m11:15:05.299210 [debug] [MainThread]: On debug: select 1 as id
+[0m11:15:05.299465 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m11:15:05.347784 [debug] [MainThread]: Postgres adapter: Error running SQL: select 1 as id
+[0m11:15:05.348206 [debug] [MainThread]: Postgres adapter: Rolling back transaction.
+[0m11:15:05.348490 [debug] [MainThread]: On debug: No close available on handle
+[0m11:15:05.348764 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m11:15:05.349209 [info ] [MainThread]: [31m1 check failed:[0m
+[0m11:15:05.349618 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  'utf-8' codec can't decode byte 0xe9 in position 103: invalid continuation byte
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m11:15:05.350525 [debug] [MainThread]: Command `dbt debug` failed at 11:15:05.350412 after 0.74 seconds
+[0m11:15:05.350823 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m11:15:05.351117 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028171035A70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002817102B410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028170E4A360>]}
+[0m11:15:05.351466 [debug] [MainThread]: Flushing usage events
+[0m11:15:06.068288 [debug] [MainThread]: An error was encountered while trying to flush usage events

@@ -1,0 +1,17 @@
+version: '3.9'
+
+services:
+  dbt:
+    build: .
+    container_name: dbt-container
+    # Se connecter au réseau du projet d'ingestion
+    networks:
+      - air-meteo-network
+    env_file:
+      - ../air-meteo/.env       # le même .env que ton projet d'ingestion
+    tty: true
+    stdin_open: true
+
+networks:
+  air-meteo-network:
+    external: true   # utilise le réseau déjà créé par ton projet d'ingestion

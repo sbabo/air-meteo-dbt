@@ -1,8 +1,8 @@
-name: air-meteo-dbt
+name: air_meteo_dbt
 version: '1.0'
 config-version: 2
 
-profile: air-meteo-dbt
+profile: air_meteo_profile
 
 model-paths: ["models"]
 target-path: "target"
